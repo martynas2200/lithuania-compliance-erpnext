@@ -143,6 +143,7 @@ msgstr "Banko kvitas"
 msgid "Bank: {0}"
 msgstr "Bankas: {0}"
 
+msgid "Barcode"
 msgstr "Brūkšninis kodas"
 
 #. Label of the bill_no (Data) field in DocType 'Sales Invoice'
@@ -412,8 +413,8 @@ msgstr ""
 #. Description of the 'Skip VAT Sum Discrepancy Check' (Check) field in DocType
 #. 'VAT Classificator'
 #: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:51
-msgid "Do not raise a validation error when the invoice VAT amount is 0 or does not match the rate above. Use this for reverse-charge / self-accounted VAT classifications (for example PVM20 or PVM21) where the supplier invoice carries no VAT but the classification rate is non-zero."
-msgstr "Nerodyti patikrinimo klaidos, jei sąskaitos faktūros PVM suma yra 0 arba neatitinka aukščiau nurodyto tarifo. Galite naudoti tai atvirkštinio apmokestinimo / savarankiškai apskaitomo PVM klasifikacijoms (pavyzdžiui, PVM20 arba PVM21), kai tiekėjo sąskaitoje faktūroje PVM nenurodytas, tačiau klasifikacijos tarifas nėra lygus nuliui."
+msgid "Do not raise a validation error when the invoice VAT amount is 0 or does not match the rate above. Use this for reverse-charge / self-accounted VAT classifications."
+msgstr "Nerodyti patikrinimo klaidos, jei sąskaitos faktūros PVM suma yra 0 arba neatitinka aukščiau nurodyto tarifo. Galite naudoti tai atvirkštinio apmokestinimo / savarankiškai apskaitomo PVM klasifikacijoms."
 
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:64
 msgid "Download"
@@ -646,6 +647,7 @@ msgstr "Išrašyta VK: Santraukos kreditinė PVM sąskaita"
 msgid "Issued VS: Summary VAT invoice"
 msgstr "Išrašyta VS: Santraukos PVM sąskaita"
 
+msgid "Item"
 msgstr "Prekė"
 
 #. Label of the item_code (Link) field in DocType 'Item Price Ignore List'

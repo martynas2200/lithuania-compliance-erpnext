@@ -135,7 +135,9 @@ def add_party_info(parent_element, party, is_customer=True):
 	else:
 		ET.SubElement(parent_element, "SupplierID").text = party.id
 	ET.SubElement(parent_element, "VATRegistrationNumber").text = party.tax_id or "ND"
-	ET.SubElement(parent_element, "RegistrationNumber").text = party.business_code or "ND"
+	ET.SubElement(parent_element, "RegistrationNumber").text = party.business_code or (
+		"ND" if not party.tax_id else ""
+	)
 	# TODO: future: should a personal code be used if the supplier a farmer
 	ET.SubElement(parent_element, "Country").text = (get_country_code(party.country) or "ND").upper()
 	ET.SubElement(parent_element, "Name").text = party.name

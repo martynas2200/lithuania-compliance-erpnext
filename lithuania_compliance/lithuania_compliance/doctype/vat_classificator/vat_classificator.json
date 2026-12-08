@@ -48,7 +48,7 @@
       "fieldtype": "Check",
       "label": "Skip VAT Sum Discrepancy Check",
       "default": "0",
-      "description": "Do not raise a validation error when the invoice VAT amount is 0 or does not match the rate above. Use this for reverse-charge / self-accounted VAT classifications (for example PVM20 or PVM21) where the supplier invoice carries no VAT but the classification rate is non-zero.",
+      "description": "Do not raise a validation error when the invoice VAT amount is 0 or does not match the rate above. Use this for reverse-charge / self-accounted VAT classifications.",
       "depends_on": "eval: !doc.is_exempt"
     },
     {
