@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Frappe Framework VERSION\n"
 "Report-Msgid-Bugs-To: developers@frappe.io\n"
 "POT-Creation-Date: 2026-11-22 09:32+0000\n"
-"PO-Revision-Date: 2026-12-08 05:44+0100\n"
+"PO-Revision-Date: 2026-12-08 12:39+0100\n"
 "Last-Translator: Martynas Miliauskas <martin@ekranas.info>\n"
 "Language-Team: \n"
 "Language: lt\n"
@@ -3613,9 +3613,8 @@ msgid "Always use this name as sender name"
 msgstr "Visada naudoti šį vardą kaip siuntėjo vardą"
 
 #: frappe/studio/utils.py:119
-#, fuzzy
 msgid "Ambiguous Script"
-msgstr "Dviprasmiškas raštas"
+msgstr "Dviprasmiškas skriptas"
 
 #. Label of the amend (Check) field in DocType 'Custom DocPerm'
 #. Label of the amend (Check) field in DocType 'DocPerm'
@@ -3656,9 +3655,8 @@ msgid "Amended From"
 msgstr "Pakeista nuo"
 
 #: flow/frontend/src/chat/toolMeta.js:166
-#, fuzzy
 msgid "Amending"
-msgstr "Pataisos"
+msgstr "Pakeičiama"
 
 #: frappe/public/js/frappe/form/save.js:16
 msgctxt "Freeze message while amending a document"
@@ -3681,22 +3679,20 @@ msgstr "Atnaujintos taisymų pavadinimų suteikimo taisyklės."
 
 #: flow/frontend/src/chat/SetupState.vue:68
 #: flow/frontend/src/settings/ModelsPanel.vue:56
-#, fuzzy
 msgid "An admin needs to connect a provider first."
 msgstr "Administratorius pirmiausia turi prijungti paslaugų teikėją."
 
 #: frappe/flow/doctype/flow_agent/flow_agent.py:144
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "An agent can bind at most {0} skills."
 msgstr "Agentas gali priskirti ne daugiau kaip {0} įgūdžių."
 
 #: frappe/flow/doctype/flow_agent/flow_agent.py:150
-#, fuzzy
 msgid "An agent cannot be its own sub-agent."
 msgstr "Agentas negali būti savo paties pogrupio agentu."
 
 #: frappe/desk/page/workspace_restore/workspace_restore.py:217
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "An edit to a shipped row in {0} cannot be carried by a customization."
 msgstr "Pakeitimai, atlikti jau išsiųstoje eilutėje {0}, negali būti perkelti naudojant pritaikymą."
 
@@ -3710,14 +3706,12 @@ msgid "An error occurred while setting Session Defaults"
 msgstr "Nustatant sesijos numatytąsias nuostatas įvyko klaida"
 
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:869
-#, fuzzy
 msgid "An error occurred while updating your session defaults."
 msgstr "Atnaujinant jūsų sesijos numatytuosius nustatymus įvyko klaida."
 
 #: frappe/public/js/talk_to_us.bundle.js:105
 #: frappe/public/js/talk_to_us.bundle.js:124
 #: frappe/public/js/talk_to_us.bundle.js:136
-#, fuzzy
 msgid "An expert will reach out to you shortly."
 msgstr "Netrukus su jumis susisieks specialistas."
 
@@ -4151,7 +4145,6 @@ msgstr "Taikoma…"
 
 #. Label of the approval_mode (Select) field in DocType 'Flow Session'
 #: frappe/flow/doctype/flow_session/flow_session.json:74
-#, fuzzy
 msgid "Approval Mode"
 msgstr "Patvirtinimo režimas"
 
@@ -4161,25 +4154,22 @@ msgstr "Būtinas patvirtinimas"
 
 #. Label of the approval_seq (Int) field in DocType 'Flow Run'
 #: frappe/flow/doctype/flow_run/flow_run.json:173
-#, fuzzy
 msgid "Approval Seq"
 msgstr "Patvirtinimo numeris"
 
 #: flow/harness/ui/core/src/components/Composer.vue:329
 #: flow/harness/ui/core/src/components/Composer.vue:354
 #: flow/harness/ui/core/src/components/SettingsGeneral.vue:4
-#, fuzzy
 msgid "Approval mode"
 msgstr "Patvirtinimo režimas"
 
 #: frappe/flow/doctype/flow_session/flow_session.py:384
-#, fuzzy
 msgid "Approval mode must be Ask, Auto or Auto-approve."
 msgstr "Patvirtinimo režimas turi būti „Paklausti“, „Automatinis“ arba „Automatinis patvirtinimas“."
 
 #: flow/harness/ui/core/src/components/Composer.vue:329
 #: flow/harness/ui/core/src/components/Composer.vue:338
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Approval mode: {0}"
 msgstr "Patvirtinimo režimas: {0}"
 
@@ -4416,11 +4406,11 @@ msgstr "Paklausk „Flow“ asistento …"
 #: flow/frontend/src/chat/FlowPage.vue:191
 #: flow/harness/ui/core/src/transcript.js:13
 msgid "Ask for approval"
-msgstr ""
+msgstr "Klausti patvirtinimo"
 
 #: flow/harness/ui/core/src/components/ApprovalCard.vue:48
 msgid "Ask for changes"
-msgstr "Paklausti atlikti pakeitimus"
+msgstr "Klausti pakeitimų"
 
 # Trigger sesssion, context?
 #. Description of the 'Approval Mode' (Select) field in DocType 'Flow Session'
@@ -4443,14 +4433,12 @@ msgid "Ask {0}…"
 msgstr "Paklausk {0}…"
 
 #: flow/frontend/src/chat/FlowPage.vue:191
-#, fuzzy
 msgid "Asks before changing anything."
 msgstr "Prieš ką nors keisdamas, visada paklausia."
 
 #: flow/harness/ui/core/src/transcript.js:13
-#, fuzzy
 msgid "Asks before edits and commands."
-msgstr "Prieš redaguodamas ir duodamas nurodymus, visų pirma paklausia."
+msgstr "Prieš redagavimą ir komandas, pirma paklausia."
 
 #: frappe/core/page/component_explorer/component_explorer.js:2395
 #: frappe/core/page/component_explorer/component_explorer.js:2407
@@ -4618,7 +4606,6 @@ msgid "Async items (loading state)"
 msgstr "Asinchroniniai elementai (įkėlimo būsena)"
 
 #: frappe/core/page/component_explorer/component_explorer.js:275
-#, fuzzy
 msgid "Async options (server search)"
 msgstr "Asinchroninės parinktys (paieška serveryje)"
 
@@ -4646,7 +4633,7 @@ msgid "At least one recipient is required"
 msgstr "Reikia nurodyti bent vieną gavėją"
 
 #: frappe/flow/doctype/flow_skill/flow_skill.py:113
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "At most {0} skills can be available to all agents."
 msgstr "Visiems agentams gali būti prieinama ne daugiau kaip {0} įgūdžių."
 
@@ -4707,7 +4694,6 @@ msgid "Attach Print"
 msgstr "Prisegti spausdinimui"
 
 #: frappe/core/doctype/attachment_queue/attachment_queue.py:55
-#, fuzzy
 msgid "Attach a PDF or an image. Other file types cannot be previewed."
 msgstr "Pridėkite PDF failą arba paveikslėlį. Kitų tipų failų peržiūrėti negalima."
 
@@ -4720,7 +4706,7 @@ msgid "Attach an import file to validate rows and mappings."
 msgstr "Pridėkite importo failą, kad būtų patikrinti įrašai ir atitikmenys."
 
 #: frappe/flow/doctype/flow_session_attachment/flow_session_attachment.py:102
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Attach at most {0} files per message."
 msgstr "Prie vienos žinutės galima pridėti ne daugiau kaip {0} failų."
 
@@ -4738,7 +4724,6 @@ msgid "Attach files / urls and add in table."
 msgstr "Pridėkite failus / adresus ir pridėkite lentelę."
 
 #: flow/harness/ui/core/src/components/Composer.vue:806
-#, fuzzy
 msgid "Attach images"
 msgstr "Pridėti paveikslėlius"
 
@@ -4767,7 +4752,7 @@ msgid "Attached To Name must be a string or an integer"
 msgstr "Prisegtas prie pavadinimo turi būti eilutė arba sveikasis skaičius"
 
 #: flow/harness/ui/core/src/components/TranscriptDialog.vue:84
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Attached: {0}"
 msgstr "Pridėta: {0}"
 
@@ -4793,7 +4778,6 @@ msgid "Attachment Gallery filters must target File."
 msgstr "Priedų galerijos filtrai turi būti pritaikyti failams."
 
 #: frappe/flow/doctype/flow_session_attachment/flow_session_attachment.py:298
-#, fuzzy
 msgid "Attachment Indexing Failed"
 msgstr "Nepavyko indeksuoti priedų"
 
@@ -4820,7 +4804,6 @@ msgstr "Priedas nerastas"
 
 #. Name of a DocType
 #: frappe/core/doctype/attachment_queue/attachment_queue.json:50
-#, fuzzy
 msgid "Attachment Queue"
 msgstr "Priedų eilė"
 
@@ -4830,7 +4813,6 @@ msgid "Attachment Removed"
 msgstr "Priedas pašalintas"
 
 #: frappe/flow/doctype/flow_session_attachment/flow_session_attachment.py:484
-#, fuzzy
 msgid "Attachment Search Failed"
 msgstr "Nepavyko rasti priedo"
 
@@ -4849,7 +4831,6 @@ msgid "Attachments"
 msgstr "Priedai"
 
 #: frappe/flow/api/api.py:610
-#, fuzzy
 msgid "Attachments must be a list of File names."
 msgstr "Priedai turi būti failų pavadinimų sąrašas."
 
@@ -4903,7 +4884,6 @@ msgid "Auth URL data should be valid JSON"
 msgstr "Auth URL duomenys turi būti galiojantis JSON"
 
 #: flow/harness/ui/app/src/App.vue:27
-#, fuzzy
 msgid "Auth token"
 msgstr "Autentifikavimo žetonas"
 
@@ -5090,7 +5070,6 @@ msgstr "Automatinio atsakymo žinutė"
 
 #. Label of the auto_sync (Check) field in DocType 'Flow Knowledge Source'
 #: frappe/flow/doctype/flow_knowledge_source/flow_knowledge_source.json:128
-#, fuzzy
 msgid "Auto Sync"
 msgstr "Automatinis sinchronizavimas"
 
@@ -5101,7 +5080,6 @@ msgstr "Automatinis priskyrimas nepavyko: {0}"
 
 #. Label of the auto (Check) field in DocType 'Studio Page Resource'
 #: frappe/studio/doctype/studio_page_resource/studio_page_resource.json:175
-#, fuzzy
 msgid "Auto fetch data on load"
 msgstr "Automatinis duomenų atsisiuntimas įkeliant puslapį"
 
@@ -5139,12 +5117,10 @@ msgid "Auto repeat skipped. The owner cannot access the reference document."
 msgstr "Automatinis kartojimas praleistas. Savininkas negali pasiekti informacinio dokumento."
 
 #: flow/frontend/src/settings/specs.js:579
-#, fuzzy
 msgid "Auto sync"
 msgstr "Automatinis sinchronizavimas"
 
 #: frappe/core/page/component_explorer/component_explorer.js:2320
-#, fuzzy
 msgid "Auto theme (picked from the name, same name same color)"
 msgstr "Automatinė tema (pasirenkama pagal pavadinimą – tas pats pavadinimas, ta pati spalva)"
 
@@ -5152,7 +5128,6 @@ msgstr "Automatinė tema (pasirenkama pagal pavadinimą – tas pats pavadinimas
 #: flow/frontend/src/chat/FlowPage.vue:192
 #: flow/harness/ui/core/src/transcript.js:14
 #: frappe/flow/doctype/flow_session/flow_session.json:75
-#, fuzzy
 msgid "Auto-approve"
 msgstr "Automatinis patvirtinimas"
 
@@ -5243,7 +5218,6 @@ msgstr "Automatizavimo veiksmas"
 
 #. Name of a DocType
 #: frappe/automation/doctype/automation_event_subscription/automation_event_subscription.json:86
-#, fuzzy
 msgid "Automation Event Subscription"
 msgstr "Automatinis renginių prenumeravimas"
 
@@ -5325,9 +5299,9 @@ msgid "Automation paused"
 msgstr "Automatizavimas sustabdytas"
 
 #: frappe/public/js/frappe/data_import/data_exporter.js:381
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Autoname: {0}"
-msgstr "Automobilių salonas: {0}"
+msgstr "Automatinis pavadinimas: {0}"
 
 #: frappe/public/js/print_format_builder/stores/useDraftSave.js:202
 #, fuzzy
@@ -5336,17 +5310,14 @@ msgstr "Automatinis išsaugojimas nepavyko"
 
 #. Label of the is_global (Check) field in DocType 'Flow Skill'
 #: frappe/flow/doctype/flow_skill/flow_skill.json:44
-#, fuzzy
 msgid "Available to All Agents"
 msgstr "Prieinama visiems agentams"
 
 #: flow/frontend/src/settings/specs.js:275
-#, fuzzy
 msgid "Available to all agents"
 msgstr "Prieinama visiems agentams"
 
 #: frappe/public/js/frappe/list/list_filter/layout_dialog.js:38
-#, fuzzy
 msgid "Available to all users"
 msgstr "Prieinama visiems vartotojams"
 
@@ -5495,24 +5466,20 @@ msgid "Back to Home"
 msgstr "Grįžti į pradžią"
 
 #: frappe/desk/page/profile/profile.vue:208
-#, fuzzy
 msgid "Back to Profile"
 msgstr "Grįžti į profilį"
 
 #: flow/frontend/src/pages/PageHeader.vue:6
 #: flow/harness/ui/core/src/components/WorkspacePanel.vue:52
-#, fuzzy
 msgid "Back to chat"
 msgstr "Grįžti į pokalbį"
 
 #: flow/frontend/src/settings/ModelsPanel.vue:8
 #: flow/frontend/src/settings/ModelsPanel.vue:19
-#, fuzzy
 msgid "Back to models"
 msgstr "Grįžti prie modelių"
 
 #: flow/harness/ui/core/src/components/SettingsPresets.vue:6
-#, fuzzy
 msgid "Back to presets"
 msgstr "Grįžti prie išankstinių nustatymų"
 
@@ -5521,34 +5488,29 @@ msgid "Back to sign in"
 msgstr "Grįžti į prisijungimo puslapį"
 
 #: flow/harness/ui/core/src/components/SettingsSkills.vue:10
-#, fuzzy
 msgid "Back to skills"
 msgstr "Grįžti prie įgūdžių"
 
 #: frappe/public/js/print_format_builder/print_format_builder.bundle.js:120
-#, fuzzy
 msgid "Back to the editor"
 msgstr "Grįžti į redaktorių"
 
 #: frappe/public/js/frappe/ui/mobile_nav.js:67
-#, fuzzy
 msgid "Back to top"
 msgstr "Atgal į viršų"
 
 #: flow/frontend/src/settings/DocPanel.vue:7
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Back to {0}"
 msgstr "Grįžti į {0}"
 
 #: ui/src/components/EmailAccounts/BackHeader.vue:22
-#, fuzzy
 msgid "Back:"
 msgstr "Atgal:"
 
 #: frappe/public/js/print_format_builder/components/inspector/SectionPropertiesPanel.vue:45
-#, fuzzy
 msgid "Background"
-msgstr "Aplinkybės"
+msgstr "Fonas"
 
 #. Label of the bg_color (Select) field in DocType 'Desktop Icon'
 #. Label of the background_color (Color) field in DocType 'Number Card'
@@ -5570,7 +5532,6 @@ msgstr "Fono paveikslėlis"
 
 #. Label of a chart in the System Workspace
 #: frappe/system/workspace/system/system.json:5
-#, fuzzy
 msgid "Background Job Activity"
 msgstr "Foninių užduočių veikla"
 
@@ -5600,7 +5561,6 @@ msgstr "Foninis spausdinimas (reikalingas, jei pateikiama daugiau kaip 25 dokume
 
 #. Label of a Sidebar Item
 #: frappe/system/sidebar/system/system.json:126
-#, fuzzy
 msgid "Background Task"
 msgstr "Fono užduotis"
 
@@ -5614,13 +5574,11 @@ msgid "Background Workers"
 msgstr "Foniniai vykdytojai"
 
 #: frappe/public/js/frappe/form/controls/text_editor.js:331
-#, fuzzy
 msgid "Background color"
 msgstr "Fono spalva"
 
 #: frappe/public/js/print_format_builder/utils.js:115
 #: frappe/utils/typst_emitter.py:170
-#, fuzzy
 msgid "Background image loaded from a web address"
 msgstr "Fono paveikslėlis įkeltas iš interneto adreso"
 
@@ -5650,7 +5608,6 @@ msgid "Bad Cron Expression"
 msgstr "Bloga Cron išraiška"
 
 #: flow/frontend/src/chat/FeedbackBar.vue:26
-#, fuzzy
 msgid "Bad response"
 msgstr "Netinkamas atsakymas"
 
@@ -5659,7 +5616,6 @@ msgid "Balance"
 msgstr "Balansas"
 
 #: flow/harness/ui/core/src/components/ThinkingPalette.vue:51
-#, fuzzy
 msgid "Balanced depth"
 msgstr "Subalansuotas gylis"
 
@@ -5713,19 +5669,16 @@ msgid "Barcode"
 msgstr "Brūkšninis kodas"
 
 #: frappe/public/js/print_format_builder/components/PrintFormatControls.vue:477
-#, fuzzy
 msgid "Barcode or QR code from a field or static value"
 msgstr "Brūkšninis kodas arba QR kodas iš lauko arba statinė reikšmė"
 
 #: frappe/public/js/print_format_builder/utils.js:139
 #: frappe/public/js/print_format_builder/utils.js:143
 #: frappe/utils/typst_emitter.py:208 frappe/utils/typst_emitter.py:217
-#, fuzzy
 msgid "Barcode that is not a QR code"
 msgstr "Brūkšninis kodas, kuris nėra QR kodas"
 
 #: frappe/utils/print_format_generator.py:180
-#, fuzzy
 msgid "Barcode value must be text under 2000 characters"
 msgstr "Brūkšninio kodo vertė turi būti tekstas, kurio ilgis neviršija 2000 simbolių"
 
@@ -5750,7 +5703,6 @@ msgstr "Bazinis URL adresas"
 
 #: frappe/flow/doctype/flow_model/flow_model.py:96
 #: frappe/flow/doctype/flow_provider/flow_provider.py:67
-#, fuzzy
 msgid "Base URL must be an absolute http(s) URL."
 msgstr "Pagrindinis URL turi būti absoliutus http(s) URL."
 
@@ -10209,7 +10161,6 @@ msgid "Cron Format"
 msgstr "„Cron“ formatas"
 
 #: flow/frontend/src/settings/specs.js:457
-#, fuzzy
 msgid "Cron expression"
 msgstr "Cron išraiška"
 
@@ -10300,9 +10251,8 @@ msgid "Current Value"
 msgstr "Dabartinė vertė"
 
 #: flow/harness/ui/core/src/components/ChatHeader.vue:79
-#, fuzzy
 msgid "Current context"
-msgstr "Dabartinė situacija"
+msgstr "Dabartinis kontekstas"
 
 #: frappe/public/js/frappe/form/workflow.js:46
 msgid "Current status"
@@ -10313,7 +10263,6 @@ msgid "Current value"
 msgstr "Dabartinė vertė"
 
 #: frappe/desk/page/profile/profile.vue:215
-#, fuzzy
 msgid "Current values"
 msgstr "Dabartinės vertės"
 
@@ -10586,7 +10535,7 @@ msgid "Custom Workspace"
 msgstr "Pasirinktinė darbo erdvė"
 
 #: frappe/studio/doctype/studio_app/studio_app.py:595
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Custom component {0} is ambiguous: {1}"
 msgstr "Pasirinktinis komponentas {0} yra dviprasmiškas: {1}"
 
@@ -10595,7 +10544,6 @@ msgid "Custom email"
 msgstr "Pasirinktinis el. paštas"
 
 #: flow/harness/ui/core/src/components/ProvidersDialog.vue:288
-#, fuzzy
 msgid "Custom endpoint"
 msgstr "Pasirinktinis galinis taškas"
 
@@ -10640,12 +10588,10 @@ msgstr "Individualūs nurodymai, numatytieji parametrai ir tema"
 #: flow/frontend/src/chat/setup/ConnectSetup.vue:173
 #: flow/frontend/src/chat/setup/ConnectSetup.vue:203
 #: flow/frontend/src/settings/ModelsPanel.vue:18
-#, fuzzy
 msgid "Custom provider"
 msgstr "Pasirinktinis teikėjas"
 
 #: frappe/core/page/component_explorer/component_explorer.js:181
-#, fuzzy
 msgid "Custom rows (footer) and empty state"
 msgstr "Pasirinktinės eilutės (apačia) ir tuščias būsenos rodymas"
 
@@ -16505,7 +16451,7 @@ msgid "Failed"
 msgstr "Nepavyko"
 
 #: frappe/core/doctype/data_import/data_import.js:2922
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Failed ({0})"
 msgstr "Nepavyko ({0})"
 
@@ -16537,7 +16483,6 @@ msgstr "Nepavykę prisijungimai (per paskutines 30 dienų)"
 
 #. Label of a number card in the System Workspace
 #: frappe/system/workspace/system/system.json:40
-#, fuzzy
 msgid "Failed Scheduled Jobs"
 msgstr "Nepavykusios suplanuotos užduotys"
 
@@ -16546,17 +16491,14 @@ msgid "Failed Transactions"
 msgstr "Nepavykę sandoriai"
 
 #: frappe/flow/doctype/flow_run/flow_run.py:72
-#, fuzzy
 msgid "Failed runs must include an error message."
 msgstr "Nesėkminguose vykdymo cikluose turi būti pateiktas klaidos pranešimas."
 
 #: frappe/core/doctype/role/role.js:643
-#, fuzzy
 msgid "Failed to add access."
 msgstr "Nepavyko suteikti prieigos."
 
 #: frappe/core/doctype/role/role.js:287
-#, fuzzy
 msgid "Failed to add user."
 msgstr "Nepavyko pridėti vartotojo."
 
@@ -16580,7 +16522,6 @@ msgid "Failed to connect to server"
 msgstr "Nepavyko prisijungti prie serverio"
 
 #: frappe/core/doctype/role/role.js:338
-#, fuzzy
 msgid "Failed to create user."
 msgstr "Nepavyko sukurti vartotojo."
 
@@ -16641,34 +16582,28 @@ msgid "Failed to import virtual doctype {}, is controller file present?"
 msgstr "Nepavyko importuoti virtualaus doctype {}, ar yra valdiklio failas?"
 
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:227
-#, fuzzy
 msgid "Failed to load Kanban board"
 msgstr "Nepavyko įkelti Kanban lentos"
 
 #: frappe/public/js/frappe/ui/embedded_list.js:18
-#, fuzzy
 msgid "Failed to load data."
 msgstr "Nepavyko įkelti duomenų."
 
 #: frappe/core/doctype/data_import/data_import.js:538
 #: frappe/core/doctype/data_import/data_import.js:1949
 #: frappe/core/doctype/data_import/data_import.js:2042
-#, fuzzy
 msgid "Failed to load import file"
 msgstr "Nepavyko įkelti importo failo"
 
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:20
-#, fuzzy
 msgid "Failed to load settings"
 msgstr "Nepavyko įkelti nustatymų"
 
 #: frappe/core/doctype/data_import/data_import.js:1149
-#, fuzzy
 msgid "Failed to load the import wizard bundle."
 msgstr "Nepavyko įkelti importo vedlio paketo."
 
 #: frappe/core/doctype/data_import/data_import.js:1125
-#, fuzzy
 msgid "Failed to load the import wizard. Please hard-refresh and try again."
 msgstr "Nepavyko įkelti importo vedlio. Atlikite priverstinį puslapio atnaujinimą ir pabandykite dar kartą."
 
@@ -16678,12 +16613,11 @@ msgid "Failed to optimize image: {0}"
 msgstr "Nepavyko optimizuoti vaizdo: {0}"
 
 #: frappe/utils/print_format.py:393
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Failed to print {0} documents"
 msgstr "Nepavyko atspausdinti {0} dokumentų"
 
 #: frappe/public/js/frappe/ui/permission_dialog.js:391
-#, fuzzy
 msgid "Failed to remove permission."
 msgstr "Nepavyko panaikinti leidimo."
 
@@ -16698,7 +16632,7 @@ msgid "Failed to render subject: {}"
 msgstr "Nepavyko pateikti temos: {}"
 
 #: frappe/utils/print_format_generator.py:35
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Failed to render template: {0}"
 msgstr "Nepavyko atvaizduoti šablono: {0}"
 
@@ -16753,7 +16687,6 @@ msgid "Failure Threshold"
 msgstr "Gedimo riba"
 
 #: frappe/core/page/component_explorer/component_explorer.js:2303
-#, fuzzy
 msgid "Fallback themes"
 msgstr "Atsarginės temos"
 
@@ -16788,25 +16721,22 @@ msgstr "Atsiliepimai"
 
 #. Label of the feedback_comment (Small Text) field in DocType 'Flow Run'
 #: frappe/flow/doctype/flow_run/flow_run.json:217
-#, fuzzy
 msgid "Feedback Comment"
-msgstr "Atsiliepimas Komentaras"
+msgstr "Atsiliepimo komentaras"
 
 #. Label of the feedback_rating (Select) field in DocType 'Flow Run'
 #: frappe/flow/doctype/flow_run/flow_run.json:210
-#, fuzzy
 msgid "Feedback Rating"
-msgstr "Atsiliepimų įvertinimas"
+msgstr "Atsiliepimo įvertinimas"
 
 #: frappe/flow/api/api.py:430
-#, fuzzy
 msgid "Feedback Too Long"
 msgstr "Atsiliepimas per ilgas"
 
 #: frappe/flow/api/api.py:439
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Feedback applies to finished runs only (this run is {0})."
-msgstr "Atsiliepimai taikomi tik užbaigtiems važiavimams (šis važiavimas yra {0})."
+msgstr "Atsiliepimai taikomi tik užbaigtiems vykdymams (šis yra {0})."
 
 #: frappe/desk/page/setup_wizard/install_fixtures.py:29
 msgid "Female"
@@ -16932,7 +16862,6 @@ msgid "Field Template"
 msgstr "Lauko šablonas"
 
 #: frappe/public/js/print_format_builder/utils.js:136
-#, fuzzy
 msgid "Field Template block"
 msgstr "Lauko šablono blokas"
 
@@ -16944,32 +16873,27 @@ msgstr "Lauko tipas"
 
 #. Option for the 'Trigger Type' (Select) field in DocType 'Automation Flow'
 #: frappe/automation/doctype/automation_flow/automation_flow.json:89
-#, fuzzy
 msgid "Field Value Changed"
 msgstr "Lauko reikšmė pasikeitė"
 
 #: frappe/automation/doctype/automation_flow/automation_flow.py:192
-#, fuzzy
 msgid "Field Value Changed trigger requires a Trigger Field"
 msgstr "Trigeriui „Lauko reikšmė pasikeitė“ būtinas trigerio laukas"
 
 #: frappe/public/js/print_format_builder/components/PrintFormatControls.vue:332
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Field \\u201c{0}\\u201d no longer exists on {1}"
-msgstr "Laukelis „{0}“ {1} nebėra"
+msgstr "Laukelio „{0}“ nebėra {1}"
 
 #: frappe/public/js/print_format_builder/components/inspector/SectionPropertiesPanel.vue:68
-#, fuzzy
 msgid "Field borders"
-msgstr "Lauko ribos"
+msgstr "Lauko kraštinės"
 
 #: frappe/automation_engine/actions/core.py:154
-#, fuzzy
 msgid "Field is required"
 msgstr "Šis laukelis yra privalomas"
 
 #: frappe/public/js/print_format_builder/components/inspector/field_properties.js:126
-#, fuzzy
 msgid "Field label"
 msgstr "Lauko pavadinimas"
 
@@ -16980,19 +16904,16 @@ msgstr "Užklausoje neleidžiamas laukas"
 #. Description of the 'Field' (Autocomplete) field in DocType 'Kanban Board
 #. Field'
 #: frappe/desk/doctype/kanban_board_field/kanban_board_field.json:15
-#, fuzzy
 msgid "Field of the board's reference doctype to show on the card."
-msgstr "Valdybos nuorodos dokumento tipo laukas, kuris bus rodomas kortelėje."
+msgstr "Lentos nuorodos dokumento tipo laukas, kuris bus rodomas kortelėje."
 
 #: frappe/public/js/print_format_builder/composables/useSnippets.js:142
-#, fuzzy
 msgid "Field saved as snippet"
 msgstr "Laukas išsaugotas kaip fragmentas"
 
 #. Description of the 'Title Field' (Autocomplete) field in DocType 'Kanban
 #. Board'
 #: frappe/desk/doctype/kanban_board/kanban_board.json:152
-#, fuzzy
 msgid "Field shown as the card title: ID or a text field."
 msgstr "Laukas, rodomas kaip kortelės pavadinimas: ID arba teksto laukas."
 
@@ -17017,7 +16938,7 @@ msgid "Field {0} does not exist on {1}"
 msgstr "Laukas {0} neegzistuoja {1}"
 
 #: frappe/studio/doctype/studio_page/studio_page.py:356
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Field {0} is not editable outside the Studio editor"
 msgstr "Lauką {0} negalima redaguoti už „Studio“ redaktoriaus ribų"
 
@@ -17257,7 +17178,6 @@ msgid "File '{0}' not found"
 msgstr "Failas „{0}“ nerastas"
 
 #: frappe/public/js/frappe/form/grid_import.js:303
-#, fuzzy
 msgid "File Changed"
 msgstr "Failas pakeistas"
 
@@ -17280,7 +17200,6 @@ msgstr "Failo pavadinimas"
 
 #. Label of the file_path (Data) field in DocType 'Studio App File'
 #: frappe/studio/doctype/studio_app_file/studio_app_file.json:28
-#, fuzzy
 msgid "File Path"
 msgstr "Failo kelias"
 
@@ -17299,7 +17218,6 @@ msgstr "Failų saugykla"
 
 #: frappe/flow/doctype/flow_skill/flow_skill.py:248
 #: frappe/flow/knowledge/extract.py:379
-#, fuzzy
 msgid "File Too Large"
 msgstr "Failas per didelis"
 
@@ -17328,17 +17246,15 @@ msgstr "Parengta failų atsarginė kopija"
 
 #: frappe/studio/doctype/studio_app/studio_app.py:577
 #: frappe/studio/files.py:172
-#, fuzzy
 msgid "File conflict"
 msgstr "Failų konfliktas"
 
 #: frappe/flow/api/api.py:474
-#, fuzzy
 msgid "File is required."
-msgstr "Reikia pateikti failą."
+msgstr "Reikia failo."
 
 #: frappe/desk/form/grid_import.py:89
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "File must be of type {0}"
 msgstr "Failas turi būti {0} tipo"
 
@@ -17352,7 +17268,7 @@ msgid "File not attached"
 msgstr "Failas nepridėtas"
 
 #: frappe/studio/api.py:305
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "File not found: {0}"
 msgstr "Failas nerastas: {0}"
 
@@ -17373,7 +17289,6 @@ msgstr "Failų tipas {0} neleidžiamas"
 
 #: frappe/public/js/data_import_wizard.bundle.js:520
 #: frappe/public/js/frappe/form/grid_import.js:251
-#, fuzzy
 msgid "File upload"
 msgstr "Failo įkėlimas"
 
@@ -17402,12 +17317,10 @@ msgstr "Failai"
 
 #. Description of the 'Attachments' (Table) field in DocType 'Flow Session'
 #: frappe/flow/doctype/flow_session/flow_session.json:126
-#, fuzzy
 msgid "Files attached across all runs in this conversation."
 msgstr "Pridėti failai iš visų šio pokalbio etapų."
 
 #: frappe/public/js/frappe/list/list_view.js:556
-#, fuzzy
 msgid "Fill in a blank form"
 msgstr "Užpildykite tuščią formą"
 
@@ -17453,7 +17366,6 @@ msgid "Filter Name"
 msgstr "Filtro pavadinimas"
 
 #: frappe/desk/doctype/list_filter/list_filter.py:85
-#, fuzzy
 msgid "Filter Name, Reference Document Type and Module are required for a standard list layout"
 msgstr "Standartiniam sąrašo išdėstymui būtina nurodyti filtro pavadinimą, nuorodos dokumento tipą ir modulį"
 
@@ -17473,12 +17385,10 @@ msgid "Filter fields have invalid backtick notation: {0}"
 msgstr "Filtravimo laukuose neteisingai užrašyta (backtick) žymė: {0}"
 
 #: frappe/core/doctype/data_import/data_import.js:2910
-#, fuzzy
 msgid "Filter import log"
 msgstr "Filtruoti importo žurnalą"
 
 #: frappe/public/js/frappe/data_import/import_tree_preview.js:55
-#, fuzzy
 msgid "Filter nodes"
 msgstr "Filtruoti mazgus"
 
@@ -17497,9 +17407,8 @@ msgid "Filtered Records"
 msgstr "Filtruoti įrašai"
 
 #: frappe/public/js/frappe/ui/components/combobox.js:1123
-#, fuzzy
 msgid "Filtered by"
-msgstr "Rūšiuota pagal"
+msgstr "Filtruota pagal"
 
 #: frappe/website/doctype/help_article/help_article.py:91
 #: frappe/www/portal.py:68
@@ -17564,7 +17473,6 @@ msgid "Filters"
 msgstr "Filtrai"
 
 #: frappe/public/js/frappe/list/list_filter/layout_dialog.js:68
-#, fuzzy
 msgid "Filters & Sorting"
 msgstr "Filtrai ir rūšiavimas"
 
@@ -17596,7 +17504,6 @@ msgid "Filters Section"
 msgstr "Filtrai"
 
 #: frappe/core/page/component_explorer/component_explorer.js:866
-#, fuzzy
 msgid "Filters applied"
 msgstr "Taikyti filtrai"
 
@@ -17610,7 +17517,6 @@ msgid "Filters applied to Link queries and Attachment Gallery files."
 msgstr "Filtrai, taikomi „Nuoroda“ užklausoms ir „Priedų galerija“ failams."
 
 #: frappe/flow/knowledge/extract.py:309
-#, fuzzy
 msgid "Filters must be a JSON object."
 msgstr "Filtrai turi būti JSON objektas."
 
@@ -17619,7 +17525,6 @@ msgid "Filters must be four-value rows with string doctypes, fields, and operato
 msgstr "Filtrai turi būti keturių reikšmių eilutės, sudarytos iš dokumentų tipų pavadinimų, laukų ir operatorių."
 
 #: frappe/flow/knowledge/extract.py:307
-#, fuzzy
 msgid "Filters must be valid JSON."
 msgstr "Filtrai turi būti galiojantys JSON."
 
@@ -17639,7 +17544,6 @@ msgstr "Filtrai:"
 
 #. Description of the 'Output' (Long Text) field in DocType 'Flow Run'
 #: frappe/flow/doctype/flow_run/flow_run.json:133
-#, fuzzy
 msgid "Final assistant message when the run completes."
 msgstr "Galutinis asistento pranešimas, kai vykdymas baigiamas."
 
@@ -17652,12 +17556,10 @@ msgid "Find {0} in {1}"
 msgstr "Rasti {0} esantį {1}"
 
 #: flow/frontend/src/chat/toolMeta.js:35
-#, fuzzy
 msgid "Finding APIs"
 msgstr "API paieška"
 
 #: flow/frontend/src/chat/toolMeta.js:25
-#, fuzzy
 msgid "Finding DocTypes"
 msgstr "DocTypes paieška"
 
@@ -17672,7 +17574,7 @@ msgid "Fingerprint Stats"
 msgstr "Pirštų atspaudų statistika"
 
 #: frappe/desk/doctype/onboarding_step/onboarding_step.py:144
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Finish {0} to finish this step."
 msgstr "Užbaigti {0}, kad užbaigtumėte šį žingsnį."
 
@@ -17687,14 +17589,12 @@ msgid "Finished At"
 msgstr "Baigta"
 
 #: flow/harness/ui/core/src/components/ProvidersDialog.vue:199
-#, fuzzy
 msgid "Finishing sign-in…"
 msgstr "Baigiama prisijungti…"
 
 #: frappe/core/doctype/data_import/data_import.js:907
-#, fuzzy
 msgid "Finishing up..."
-msgstr "Baigiame..."
+msgstr "Baigiama…"
 
 #: frappe/public/js/frappe/form/grid_pagination.js:123
 msgid "First"
@@ -17753,22 +17653,18 @@ msgid "Fit"
 msgstr "Sutalpinti"
 
 #: frappe/public/js/frappe/form/grid_import.js:131
-#, fuzzy
 msgid "Fix Issues"
 msgstr "Išspręsti problemas"
 
 #: frappe/public/js/data_import_wizard.bundle.js:6
-#, fuzzy
 msgid "Fix issues"
 msgstr "Išspręsti problemas"
 
 #: frappe/public/js/data_import_wizard.bundle.js:1041
-#, fuzzy
 msgid "Fix issues summary"
 msgstr "Problemų ištaisymo santrauka"
 
 #: frappe/public/js/print_format_builder/components/PrintFormatControls.vue:503
-#, fuzzy
 msgid "Fixed text like a title or a note"
 msgstr "Fiksuotas tekstas, pavyzdžiui, pavadinimas ar pastaba"
 
@@ -17800,7 +17696,6 @@ msgstr "Dešimtainio skaičiaus tikslumas"
 #. Option for the 'Dock' (Select) field in DocType 'User'
 #: frappe/core/doctype/user/user.json:820
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:576
-#, fuzzy
 msgid "Floating"
 msgstr "Plaukiojantis"
 
@@ -18478,7 +18373,7 @@ msgid "For {0}"
 msgstr "Dėl {0}"
 
 #: frappe/core/doctype/doctype/doctype.py:1917
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "For {0} at level {1} in {2} in row {3}"
 msgstr "Dėl {0} lygio {1}, {2} eilutėje {3}"
 
@@ -18687,17 +18582,14 @@ msgstr "Frappe"
 #. Label of the frappe_app (Select) field in DocType 'Studio Page'
 #: frappe/studio/doctype/studio_app/studio_app.json:72
 #: frappe/studio/doctype/studio_page/studio_page.json:150
-#, fuzzy
 msgid "Frappe App (for export)"
 msgstr "„Frappe“ programa (skirta eksportui)"
 
 #: frappe/studio/doctype/studio_app/studio_app.py:470
-#, fuzzy
 msgid "Frappe App must be set to export the Studio App."
 msgstr "„Frappe“ programėlė turi būti nustatyta taip, kad eksportuotų „Studio“ programėlę."
 
 #: frappe/integrations/frappe_providers/frappecloud_billing.py:177
-#, fuzzy
 msgid "Frappe Cloud could not accept your request. Please try again later."
 msgstr "„Frappe Cloud“ negalėjo patenkinti jūsų užklausos. Prašome pabandyti vėliau."
 
@@ -18720,7 +18612,6 @@ msgid "Frappe Mail Site"
 msgstr "Frappe pašto svetainė"
 
 #: ui/src/components/EmailAccounts/AccountFields.vue:26
-#, fuzzy
 msgid "Frappe Mail site"
 msgstr "„Frappe Mail“ svetainė"
 
@@ -18732,9 +18623,8 @@ msgstr "Frappe palaikymas"
 
 #. Option for the 'Type' (Select) field in DocType 'Page'
 #: frappe/core/doctype/page/page.json:61
-#, fuzzy
 msgid "Frappe UI"
-msgstr "Vartotojo sąsajos klavišai"
+msgstr "Frappe UI"
 
 #: frappe/public/js/frappe/legacy_gravatar_cleanup.js:18
 msgid "Frappe no longer uses Gravatar because it can disclose hashed email addresses to a third-party service. To fully stop this behavior, existing Gravatar image URLs must be deleted."
@@ -18745,7 +18635,6 @@ msgid "Frappe page builder using components"
 msgstr "Frappe puslapio kūrėjas, naudojantis komponentus"
 
 #: frappe/email/doctype/email_account/email_account_list.js:471
-#, fuzzy
 msgid "Frappe wasn't allowed to read and send your email. Sign in again and allow access to your mail."
 msgstr "„Frappe“ nebuvo suteikta teisė skaityti ir siųsti jūsų el. laiškus. Prisijunkite dar kartą ir suteikite prieigą prie savo el. pašto."
 
@@ -18834,9 +18723,8 @@ msgstr "Iš naudotojo"
 
 #. Label of the from_value (Data) field in DocType 'Automation Flow'
 #: frappe/automation/doctype/automation_flow/automation_flow.json:103
-#, fuzzy
 msgid "From Value"
-msgstr "Iš „Value“"
+msgstr "Iš reikšmės"
 
 #: frappe/public/js/frappe/utils/diffview.js:31
 msgid "From version"
@@ -18885,7 +18773,6 @@ msgstr "Reikia nurodyti pilną vardą ir pavardę."
 #: flow/harness/ui/core/src/components/WorkspacePanel.vue:116
 #: flow/harness/ui/core/src/components/WorkspacePanel.vue:154
 #: frappe/public/js/frappe/views/communication.js:93
-#, fuzzy
 msgid "Full screen"
 msgstr "Visas ekranas"
 
@@ -18903,22 +18790,19 @@ msgstr "Funkcija, pagrįsta"
 
 #. Label of the slug (Data) field in DocType 'Flow Tool'
 #: frappe/flow/doctype/flow_tool/flow_tool.json:38
-#, fuzzy
 msgid "Function Name"
 msgstr "Funkcijos pavadinimas"
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:95
-#, fuzzy
 msgid "Function Name must be snake_case: start with a lowercase letter, then lowercase letters, digits or underscores."
 msgstr "Funkcijos pavadinimas turi būti rašomas „snake_case“ stiliumi: prasidėti mažąja raide, po to eiti mažosios raidės, skaitmenys arba apatiniai brūkšneliai."
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:110
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Function Name {0} is reserved for Flow's own tools and app tools."
 msgstr "Funkcijos pavadinimas {0} yra rezervuotas „Flow“ vidiniams įrankiams ir programų įrankiams."
 
 #: flow/frontend/src/settings/specs.js:322
-#, fuzzy
 msgid "Function name"
 msgstr "Funkcijos pavadinimas"
 
@@ -19014,17 +18898,14 @@ msgstr "Bendra"
 
 #. Label of the general_access (Select) field in DocType 'Flow Session'
 #: frappe/flow/doctype/flow_session/flow_session.json:83
-#, fuzzy
 msgid "General Access"
 msgstr "Bendrasis prieinamumas"
 
 #: flow/frontend/src/chat/ShareChat.vue:4
-#, fuzzy
 msgid "General access"
 msgstr "Bendrasis prieinamumas"
 
 #: frappe/flow/api/api.py:388
-#, fuzzy
 msgid "General access must be \"Restricted\" (only the people added) or \"Everyone\" (every Flow user)."
 msgstr "Bendrasis prieigos lygis turi būti „Ribotas“ (tik įtraukti asmenys) arba „Visi“ (kiekvienas „Flow“ vartotojas)."
 
@@ -19110,7 +18991,7 @@ msgid "Get Fields"
 msgstr "Gauti laukus"
 
 #: frappe/website/doctype/web_form/web_form.js:458
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Get Fields from {0}"
 msgstr "Gauti laukus iš {0}"
 
@@ -19135,9 +19016,8 @@ msgid "Get Started"
 msgstr "Pradėti"
 
 #: flow/harness/ui/core/src/components/KeyButton.vue:23
-#, fuzzy
 msgid "Get a key"
-msgstr "Gaukite raktą"
+msgstr "Gauti raktą"
 
 #. Description of the 'Try a Naming Series' (Data) field in DocType 'Document
 #. Naming Settings'
@@ -20008,7 +19888,6 @@ msgid "Height"
 msgstr "Aukštis"
 
 #: flow/frontend/src/chat/SetupState.vue:60
-#, fuzzy
 msgid "Hello"
 msgstr "Sveiki"
 
@@ -20017,7 +19896,7 @@ msgid "Hello,"
 msgstr "Sveiki,"
 
 #: flow/frontend/src/chat/SetupState.vue:60
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Hello, {0}"
 msgstr "Sveiki, {0}"
 
@@ -20062,7 +19941,6 @@ msgid "Help HTML"
 msgstr "Pagalba HTML"
 
 #: frappe/public/js/talk_to_us.bundle.js:25
-#, fuzzy
 msgid "Help us prepare"
 msgstr "Padėkite mums pasiruošti"
 
@@ -20073,13 +19951,11 @@ msgstr "Pagalba: Nuorodos URL: Norėdami pateikti nuorodą į kitą sistemos įr
 
 #. Label of the small_model (Link) field in DocType 'Flow Settings'
 #: frappe/flow/doctype/flow_settings/flow_settings.json:19
-#, fuzzy
 msgid "Helper Model"
 msgstr "Pagalbinis modelis"
 
 #: flow/frontend/src/settings/specs.js:670
 #: flow/harness/ui/core/src/components/SettingsGeneral.vue:7
-#, fuzzy
 msgid "Helper model"
 msgstr "Pagalbinis modelis"
 
@@ -20278,12 +20154,10 @@ msgid "Hide Weekends"
 msgstr "Paslėpti savaitgalius"
 
 #: flow/frontend/src/chat/tools/CodeCard.vue:4
-#, fuzzy
 msgid "Hide code"
 msgstr "Paslėpti kodą"
 
 #: frappe/public/js/print_format_builder/components/inspector/field_properties.js:175
-#, fuzzy
 msgid "Hide colon"
 msgstr "Paslėpti dvitaškį"
 
@@ -20298,7 +20172,6 @@ msgid "Hide details"
 msgstr "Paslėpti informaciją"
 
 #: flow/harness/ui/core/src/components/EditorView.vue:49
-#, fuzzy
 msgid "Hide files"
 msgstr "Paslėpti failus"
 
@@ -20324,7 +20197,6 @@ msgid "Hide navbar"
 msgstr "Paslėpti naršymo juostą"
 
 #: flow/harness/ui/core/src/components/SessionSidebar.vue:49
-#, fuzzy
 msgid "Hide sidebar"
 msgstr "Paslėpti šoninę juostą"
 
@@ -20451,9 +20323,8 @@ msgid "Hourly rate limit for generating password reset links"
 msgstr "Valandos įkainio riba generuojant slaptažodžio atstatymo nuorodas"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:280
-#, fuzzy
 msgid "Hours"
-msgstr "Darbo laikas"
+msgstr "Valandos"
 
 #: frappe/public/js/frappe/form/controls/duration.js:29
 msgctxt "Duration"
@@ -21378,13 +21249,11 @@ msgid "Import Zip"
 msgstr "Importuoti Zip"
 
 #: frappe/core/doctype/data_import/data_import.js:827
-#, fuzzy
 msgid "Import could not start. Please resolve the errors in the import file."
 msgstr "Importavimas nepavyko. Prašome ištaisyti klaidas importo faile."
 
 #: frappe/core/doctype/data_import/data_import.js:2697
 #: frappe/core/doctype/data_import/data_import.js:2703
-#, fuzzy
 msgid "Import failed"
 msgstr "Importavimas nepavyko"
 
@@ -21396,33 +21265,28 @@ msgstr "Importas iš „Google Sheets“"
 
 #: frappe/core/doctype/data_import/data_import.js:1051
 #: frappe/core/doctype/data_import/data_import.js:3004
-#, fuzzy
 msgid "Import is running. Progress updates will appear shortly."
-msgstr "Importavimas vyksta. Netrukus bus rodomi pažangos atnaujinimai."
+msgstr "Importavimas vyksta. Netrukus bus rodomi progreso atnaujinimai."
 
 #: frappe/core/doctype/data_import/data_import.js:3197
-#, fuzzy
 msgid "Import log"
 msgstr "Importavimo žurnalas"
 
 #: flow/frontend/src/settings/specs.js:369
-#, fuzzy
 msgid "Import path"
 msgstr "Importavimo kelias"
 
 #: frappe/flow/lib/resolver.py:69
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Import path {0} is not a Tool or callable."
 msgstr "Importavimo kelias {0} nėra įrankis ar iškvietamas objektas."
 
 #: frappe/public/js/data_import_wizard.bundle.js:448
-#, fuzzy
 msgid "Import settings"
 msgstr "Importuoti nustatymus"
 
 #: frappe/public/js/data_import_wizard.bundle.js:373
 #: frappe/public/js/data_import_wizard.bundle.js:399
-#, fuzzy
 msgid "Import steps"
 msgstr "Importavimo veiksmai"
 
@@ -21439,29 +21303,27 @@ msgid "Import timed out, please re-try."
 msgstr "Importo laiko limitas baigėsi, bandykite dar kartą."
 
 #: frappe/public/js/frappe/data_import/data_import_dialog.js:33
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Import {0}"
 msgstr "Importuoti {0}"
 
 #. Option for the 'Type' (Select) field in DocType 'Flow Tool'
 #: frappe/core/doctype/data_import/importer.py:508
 #: frappe/flow/doctype/flow_tool/flow_tool.json:54
-#, fuzzy
 msgid "Imported"
 msgstr "Importuota"
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:126
-#, fuzzy
 msgid "Imported tools must not define inline code."
 msgstr "Importuoti įrankiai neturi apibrėžti įterptojo kodo."
 
 #: frappe/core/doctype/data_import/data_import.js:94
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Importing or updating {0} of {1}, {2}"
 msgstr "Importuojama arba atnaujinama {0} iš {1}, {2}"
 
 #: frappe/core/doctype/data_import/data_import.js:3013
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Importing row {0} of {1}"
 msgstr "Importuojama eilutė {0} iš {1}"
 
@@ -21469,7 +21331,6 @@ msgstr "Importuojama eilutė {0} iš {1}"
 #: frappe/core/doctype/data_import/data_import.js:1046
 #: frappe/core/doctype/data_import/data_import.js:1380
 #: frappe/core/doctype/data_import/data_import.js:2996
-#, fuzzy
 msgid "Importing your data"
 msgstr "Duomenų importavimas"
 
@@ -21569,17 +21430,14 @@ msgid "In Standard Filter"
 msgstr "Standartiniame filtre"
 
 #: frappe/flow/lib/session.py:127
-#, fuzzy
 msgid "In Use"
-msgstr "Naudojimas"
+msgstr "Naudojama"
 
 #: frappe/desk/page/workspace_restore/workspace_restore.py:111
-#, fuzzy
 msgid "In developer mode a standard workspace's edits belong to the app's JSON, not to a customization."
 msgstr "Kūrėjo režimu standartinės darbo erdvės pakeitimai priskiriami programos JSON failui, o ne individualizavimui."
 
 #: flow/harness/ui/core/src/components/SessionSidebar.vue:527
-#, fuzzy
 msgid "In one list"
 msgstr "Viename sąraše"
 
@@ -21667,7 +21525,6 @@ msgstr "Įtraukti paslėptus stulpelius"
 #: frappe/core/doctype/docfield/docfield.json:670
 #: frappe/custom/doctype/custom_field/custom_field.json:528
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json:307
-#, fuzzy
 msgid "Include in Import Template"
 msgstr "Įtraukti į importo šabloną"
 
@@ -21680,7 +21537,7 @@ msgid "Include symbols, numbers and capital letters in the password"
 msgstr "Į slaptažodį įtraukite simbolius, skaičius ir didžiąsias raides"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/global_search.js:74
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Include {0} in global search"
 msgstr "Įtraukti {0} į bendrą paiešką"
 
@@ -21720,12 +21577,10 @@ msgid "Incoming email account not correct"
 msgstr "Įeinančio el. pašto paskyra neteisinga"
 
 #: ui/src/components/EmailAccounts/AccountFields.vue:100
-#, fuzzy
 msgid "Incoming port"
 msgstr "Įeinantis prievadas"
 
 #: ui/src/components/EmailAccounts/AccountFields.vue:92
-#, fuzzy
 msgid "Incoming server (IMAP)"
 msgstr "Gautųjų laiškų serveris (IMAP)"
 
@@ -21758,7 +21613,6 @@ msgid "Incorrect Verification code"
 msgstr "Neteisingas patvirtinimo kodas"
 
 #: frappe/public/js/frappe/views/gantt/gantt_view.js:88
-#, fuzzy
 msgid "Incorrect configuration"
 msgstr "Neteisingi nustatymai"
 
@@ -21772,17 +21626,14 @@ msgid "Incorrect value:"
 msgstr "Neteisinga vertė:"
 
 #: frappe/public/js/print_format_builder/components/inspector/Stepper.vue:35
-#, fuzzy
 msgid "Increase"
 msgstr "Padidinti"
 
 #: flow/harness/ui/core/src/components/SettingsAppearance.vue:77
-#, fuzzy
 msgid "Increase font size"
 msgstr "Padidinti šrifto dydį"
 
 #: frappe/public/js/frappe/form/controls/text_editor.js:323
-#, fuzzy
 msgid "Increase indent"
 msgstr "Padidinti įtrauką"
 
@@ -21819,7 +21670,6 @@ msgstr "Sėkmingai sukurtas indeksas dokumento tipui {1} stulpelyje {0}"
 #. Label of the section_break_status (Section Break) field in DocType 'Flow
 #. Knowledge Source'
 #: frappe/flow/doctype/flow_knowledge_source/flow_knowledge_source.json:161
-#, fuzzy
 msgid "Indexing"
 msgstr "Indeksavimas"
 
@@ -21871,7 +21721,6 @@ msgstr "Informacija:"
 
 #. Option for the 'Visibility' (Select) field in DocType 'Custom Workspace'
 #: frappe/desk/doctype/custom_workspace/custom_workspace.json:50
-#, fuzzy
 msgid "Inherit"
 msgstr "Paveldėti"
 
@@ -21882,13 +21731,11 @@ msgstr "Pradinis sinchronizavimo skaičius"
 
 #. Label of the initial_value (Code) field in DocType 'Studio Page Variable'
 #: frappe/studio/doctype/studio_page_variable/studio_page_variable.json:31
-#, fuzzy
 msgid "Initial Value"
 msgstr "Pradinė vertė"
 
 #. Option for the 'Mode' (Select) field in DocType 'Flow Session Attachment'
 #: frappe/flow/doctype/flow_session_attachment/flow_session_attachment.json:54
-#, fuzzy
 msgid "Inline"
 msgstr "Įterptinis"
 
@@ -21897,7 +21744,7 @@ msgstr "Įterptinis"
 #: frappe/flow/doctype/flow_session_attachment/flow_session_attachment.json:50
 #, fuzzy
 msgid "Inline: the text went into its turn's message. Retrieval: chunked and embedded (oversized files); the best matches are appended to each later turn. Image: sent to the model as an image."
-msgstr "Įterptas: tekstas buvo įtrauktas į atitinkamo turo pranešimą. Išgava: suskaidyta į fragmentus ir įterpta (didelio dydžio failai); geriausiai atitinkantys fragmentai pridedami prie kiekvieno vėlesnio turo. Vaizdas: nusiųstas modeliui kaip vaizdas."
+msgstr "Įterptinis: tekstas buvo įtrauktas į atitinkamo eilės pranešimą. Išgava: suskaidyta į fragmentus ir įterpta (didelio dydžio failai); geriausiai atitinkantys fragmentai pridedami prie kiekvieno vėlesnio turo. Vaizdas: nusiųstas modeliui kaip vaizdas."
 
 #. Option for the 'Database Engine' (Select) field in DocType 'DocType'
 #: frappe/core/doctype/doctype/doctype.json:476
@@ -21909,30 +21756,25 @@ msgstr "InnoDB"
 #: frappe/flow/doctype/flow_run/flow_run.json:129
 #: frappe/flow/doctype/flow_run/flow_run_detail.html:17
 #: frappe/flow/doctype/flow_run/flow_run_detail.html:34
-#, fuzzy
 msgid "Input"
 msgstr "Įvestis"
 
 #. Label of the input_name (Data) field in DocType 'Studio Component Input'
 #: frappe/studio/doctype/studio_component_input/studio_component_input.json:21
-#, fuzzy
 msgid "Input Name"
-msgstr "Įveskite vardą"
+msgstr "Įvesties vardas"
 
 #: frappe/studio/doctype/studio_component/studio_component.py:93
-#, fuzzy
 msgid "Input rows are deprecated"
 msgstr "Įvesties eilutės yra pasenusios"
 
 #. Label of the section_break_io (Section Break) field in DocType 'Flow Run'
 #: frappe/flow/doctype/flow_run/flow_run.json
-#, fuzzy
 msgid "Input → Output"
 msgstr "Įvestis → Išvestis"
 
 #. Label of the inputs (Table) field in DocType 'Studio Component'
 #: frappe/studio/doctype/studio_component/studio_component.json:42
-#, fuzzy
 msgid "Inputs"
 msgstr "Įvestys"
 
@@ -22015,12 +21857,10 @@ msgstr "Įterpti nuorodą"
 
 #. Option for the 'Import Type' (Select) field in DocType 'Data Import'
 #: frappe/core/doctype/data_import/data_import.json:56
-#, fuzzy
 msgid "Insert or Update Records"
 msgstr "Įrašų įterpimas arba atnaujinimas"
 
 #: frappe/public/js/frappe/form/controls/text_editor.js:319
-#, fuzzy
 msgid "Insert video"
 msgstr "Įterpti vaizdo įrašą"
 
@@ -22032,14 +21872,12 @@ msgstr "Įterpta"
 
 #. Option for the 'Dashboards' (Select) field in DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json:720
-#, fuzzy
 msgid "Insights"
 msgstr "Įžvalgos"
 
 #: frappe/core/page/dashboard_view/dashboard_view.js:159
-#, fuzzy
 msgid "Install Insights"
-msgstr "Įdiegti „Insights“"
+msgstr "Įdiegti „Įžvalgos“"
 
 #: frappe/core/doctype/system_settings/system_settings.js:122
 msgid "Install it:"
@@ -22079,7 +21917,6 @@ msgid "Instructions"
 msgstr "Instrukcijos"
 
 #: flow/frontend/src/settings/FlowSettings.vue:25
-#, fuzzy
 msgid "Instructions agents can use for specific tasks."
 msgstr "Nurodymai, kuriais agentai gali vadovautis atlikdami konkrečias užduotis."
 
@@ -22162,7 +21999,6 @@ msgstr "Interesai"
 
 #. Label of the interface_tab (Tab Break) field in DocType 'Studio Component'
 #: frappe/studio/doctype/studio_component/studio_component.json:36
-#, fuzzy
 msgid "Interface"
 msgstr "Sąsaja"
 
@@ -22252,12 +22088,10 @@ msgid "Invalid \"mandatory_depends_on\" expression"
 msgstr "Netinkama \"privaloma_priklauso_nuo\" išraiška"
 
 #: frappe/flow/tools/builtins.py:1081
-#, fuzzy
 msgid "Invalid API"
 msgstr "Neteisingas API"
 
 #: frappe/flow/api/api.py:389
-#, fuzzy
 msgid "Invalid Access"
 msgstr "Neteisėta prieiga"
 
@@ -22266,33 +22100,27 @@ msgid "Invalid Action"
 msgstr "Neteisingas veiksmas"
 
 #: frappe/flow/api/api.py:621
-#, fuzzy
 msgid "Invalid Answers"
 msgstr "Neteisingi atsakymai"
 
 #: frappe/studio/utils.py:154
-#, fuzzy
 msgid "Invalid App"
 msgstr "Neteisinga programa"
 
 #: frappe/flow/doctype/flow_session/flow_session.py:384
-#, fuzzy
 msgid "Invalid Approval Mode"
 msgstr "Neteisingas patvirtinimo režimas"
 
 #: frappe/flow/api/api.py:474
-#, fuzzy
 msgid "Invalid Attachment"
 msgstr "Neteisingas priedas"
 
 #: frappe/flow/api/api.py:610
-#, fuzzy
 msgid "Invalid Attachments"
 msgstr "Neteisingi priedai"
 
 #: frappe/flow/doctype/flow_model/flow_model.py:97
 #: frappe/flow/doctype/flow_provider/flow_provider.py:67
-#, fuzzy
 msgid "Invalid Base URL"
 msgstr "Neteisingas bazinis URL"
 
@@ -22303,35 +22131,29 @@ msgstr "Netinkamas CSV formatas"
 #: frappe/flow/doctype/flow_knowledge_settings/flow_knowledge_settings.py:33
 #: frappe/flow/doctype/flow_knowledge_settings/flow_knowledge_settings.py:35
 #: frappe/flow/doctype/flow_knowledge_source/flow_knowledge_source.py:82
-#, fuzzy
 msgid "Invalid Chunking"
 msgstr "Neteisingas suskaidymas į fragmentus"
 
 #: frappe/integrations/frappe_providers/cloud_settings.py:314
-#, fuzzy
 msgid "Invalid Cloud Settings data."
 msgstr "Neteisingi debesies nustatymų duomenys."
 
 #: frappe/integrations/frappe_providers/cloud_settings.py:305
 #: frappe/integrations/frappe_providers/cloud_settings.py:327
-#, fuzzy
 msgid "Invalid Cloud Settings operation."
 msgstr "Neteisinga operacija, susijusi su debesies nustatymais."
 
 #: frappe/integrations/frappe_providers/cloud_settings.py:333
 #: frappe/integrations/frappe_providers/cloud_settings.py:335
-#, fuzzy
 msgid "Invalid Cloud Settings query."
 msgstr "Neteisingas užklausos „Debesies nustatymai“ turinys."
 
 #: frappe/integrations/frappe_providers/cloud_settings.py:337
-#, fuzzy
 msgid "Invalid Cloud Settings time window."
-msgstr "Neteisingas „Cloud Settings“ laiko intervalas."
+msgstr "Neteisingas debesies nustatymų laiko intervalas."
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:165
 #: frappe/flow/doctype/flow_tool/flow_tool.py:195
-#, fuzzy
 msgid "Invalid Code"
 msgstr "Neteisingas kodas"
 
@@ -22340,13 +22162,11 @@ msgid "Invalid Code. Please try again."
 msgstr "Netinkamas kodas. Bandykite dar kartą."
 
 #: frappe/studio/doctype/studio_component/studio_component.py:340
-#, fuzzy
 msgid "Invalid Component ID"
 msgstr "Neteisingas komponento identifikatorius"
 
 #: frappe/flow/utils/conditions.py:24
 #: frappe/printing/doctype/print_format/print_format.py:342
-#, fuzzy
 msgid "Invalid Condition"
 msgstr "Neteisinga sąlyga"
 
@@ -22356,7 +22176,6 @@ msgid "Invalid Condition: {}"
 msgstr "Negaliojanti sąlyga: {}"
 
 #: frappe/flow/knowledge/extract.py:107 frappe/flow/knowledge/extract.py:114
-#, fuzzy
 msgid "Invalid Content Fields"
 msgstr "Neteisingi turinio laukai"
 
@@ -22370,7 +22189,6 @@ msgid "Invalid Credentials for Email Account: {0}"
 msgstr "Netinkami el. pašto paskyros kredencialai: {0}"
 
 #: frappe/flow/doctype/flow_trigger/flow_trigger.py:129
-#, fuzzy
 msgid "Invalid Cron"
 msgstr "Neteisingas „Cron“"
 
@@ -22379,7 +22197,7 @@ msgid "Invalid Date"
 msgstr "Negaliojanti data"
 
 #: frappe/flow/doctype/flow_trigger/flow_trigger.py:117
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Invalid Doc Event: {0}"
 msgstr "Neteisingas dokumento įvykis: {0}"
 
@@ -22402,13 +22220,11 @@ msgid "Invalid Email."
 msgstr "Neteisingas el. pašto adresas."
 
 #: frappe/website/doctype/web_form_request/web_form_request.py:53
-#, fuzzy
 msgid "Invalid Expiry"
 msgstr "Neteisinga galiojimo pabaigos data"
 
 #: frappe/flow/doctype/flow_model/flow_model.py:105
 #: frappe/flow/doctype/flow_model/flow_model.py:107
-#, fuzzy
 msgid "Invalid Extra Params"
 msgstr "Neteisingi papildomi parametrai"
 
@@ -22419,7 +22235,6 @@ msgstr "Neteisingas lauko pavadinimas"
 
 #: frappe/desk/form/grid_import.py:90 frappe/desk/form/grid_import.py:286
 #: frappe/desk/form/grid_import.py:293
-#, fuzzy
 msgid "Invalid File"
 msgstr "Neteisingas failas"
 
@@ -22443,7 +22258,6 @@ msgid "Invalid Filter Value"
 msgstr "Netinkama filtro reikšmė"
 
 #: frappe/flow/knowledge/extract.py:307 frappe/flow/knowledge/extract.py:309
-#, fuzzy
 msgid "Invalid Filters"
 msgstr "Neteisingi filtrai"
 
@@ -22458,7 +22272,6 @@ msgid "Invalid Filters for field {0}. Filters must be valid JSON."
 msgstr "Lauke {0} nurodyti netinkami filtrai. Filtrai turi būti tinkamo JSON formato."
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:97
-#, fuzzy
 msgid "Invalid Function Name"
 msgstr "Neteisingas funkcijos pavadinimas"
 
@@ -22467,12 +22280,10 @@ msgid "Invalid Home Page"
 msgstr "Neteisingas pagrindinis puslapis"
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:123
-#, fuzzy
 msgid "Invalid Import Path"
 msgstr "Neteisingas importo kelias"
 
 #: frappe/flow/doctype/flow_agent/flow_agent.py:312
-#, fuzzy
 msgid "Invalid Instructions"
 msgstr "Neteisingos instrukcijos"
 
@@ -22482,12 +22293,11 @@ msgid "Invalid JSON"
 msgstr "Neteisingas JSON"
 
 #: frappe/flow/doctype/flow_trigger/flow_trigger.py:143
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Invalid Jinja template: {0}"
 msgstr "Neteisingas „Jinja“ šablonas: {0}"
 
 #: frappe/flow/knowledge/knowledge.py:79
-#, fuzzy
 msgid "Invalid Knowledge Base"
 msgstr "Neteisinga žinių bazė"
 
@@ -22504,29 +22314,24 @@ msgid "Invalid Mail Server. Please rectify and try again."
 msgstr "Netinkamas pašto serveris. Ištaisykite ir bandykite dar kartą."
 
 #: frappe/flow/doctype/flow_agent/flow_agent.py:135
-#, fuzzy
 msgid "Invalid Max Iterations"
 msgstr "Neteisingas maksimalus kartojimų skaičius"
 
 #: frappe/flow/api/api.py:184
 #: frappe/flow/doctype/flow_session/flow_session.py:241
-#, fuzzy
 msgid "Invalid Message"
 msgstr "Neteisingas pranešimas"
 
 #: frappe/flow/api/api.py:305
-#, fuzzy
 msgid "Invalid Model"
 msgstr "Neteisingas modelis"
 
 #: frappe/flow/doctype/flow_model/flow_model.py:87
 #: frappe/flow/doctype/flow_model/flow_model.py:130
-#, fuzzy
 msgid "Invalid Model ID"
 msgstr "Neteisingas modelio ID"
 
 #: frappe/flow/utils/system_generated.py:95
-#, fuzzy
 msgid "Invalid Name"
 msgstr "Neteisingas pavadinimas"
 
@@ -22564,7 +22369,6 @@ msgid "Invalid Package Name"
 msgstr "Neteisingas paketo pavadinimas"
 
 #: frappe/studio/doctype/studio_page/studio_page.py:128
-#, fuzzy
 msgid "Invalid Page Title"
 msgstr "Neteisingas puslapio pavadinimas"
 
@@ -22573,12 +22377,10 @@ msgid "Invalid Parameters."
 msgstr "Netinkami parametrai."
 
 #: frappe/core/doctype/user/user.py:1311
-#, fuzzy
 msgid "Invalid Password"
 msgstr "Neteisingas slaptažodis"
 
 #: frappe/flow/api/api.py:288
-#, fuzzy
 msgid "Invalid Path"
 msgstr "Neteisingas kelias"
 
@@ -22587,22 +22389,18 @@ msgid "Invalid Phone Number"
 msgstr "Neteisingas telefono numeris"
 
 #: frappe/flow/api/api.py:335
-#, fuzzy
 msgid "Invalid Preference"
 msgstr "Neteisingas nustatymas"
 
 #: frappe/utils/print_format.py:617
-#, fuzzy
 msgid "Invalid Print Format"
 msgstr "Neteisingas spausdinimo formatas"
 
 #: frappe/flow/doctype/flow_provider/flow_provider.py:59
-#, fuzzy
 msgid "Invalid Provider"
 msgstr "Neteisingas paslaugų teikėjas"
 
 #: frappe/flow/api/api.py:425
-#, fuzzy
 msgid "Invalid Rating"
 msgstr "Neteisingas įvertinimas"
 
@@ -22613,12 +22411,10 @@ msgid "Invalid Request"
 msgstr "Netinkama užklausa"
 
 #: frappe/desk/doctype/sidebar/sidebar.py:985
-#, fuzzy
 msgid "Invalid Route"
 msgstr "Neteisingas maršrutas"
 
 #: frappe/flow/api/api.py:423
-#, fuzzy
 msgid "Invalid Run"
 msgstr "Neteisingas vykdymas"
 
@@ -22626,17 +22422,14 @@ msgstr "Neteisingas vykdymas"
 #: frappe/flow/doctype/flow_trigger/flow_trigger.py:94
 #: frappe/flow/doctype/flow_trigger/flow_trigger.py:100
 #: frappe/flow/doctype/flow_trigger/flow_trigger.py:107
-#, fuzzy
 msgid "Invalid Run As"
 msgstr "Neteisingas „Vykdyti kaip“ nurodymas"
 
 #: frappe/flow/memory/memory.py:33
-#, fuzzy
 msgid "Invalid Scope"
 msgstr "Neteisinga taikymo sritis"
 
 #: frappe/flow/api/api.py:221
-#, fuzzy
 msgid "Invalid Screen"
 msgstr "Neteisingas ekranas"
 
@@ -22646,48 +22439,39 @@ msgid "Invalid Search Field {0}"
 msgstr "Netinkamas paieškos laukas {0}"
 
 #: frappe/flow/utils/safe_exec.py:152
-#, fuzzy
 msgid "Invalid Sender"
 msgstr "Neteisingas siuntėjas"
 
 #: frappe/flow/api/api.py:505
-#, fuzzy
 msgid "Invalid Session"
 msgstr "Sesija nebegalioja"
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:184
-#, fuzzy
 msgid "Invalid Signature"
 msgstr "Neteisingas parašas"
 
 #: frappe/printing/doctype/print_format_snippet/print_format_snippet.py:44
 #: frappe/printing/doctype/print_format_snippet/print_format_snippet.py:47
-#, fuzzy
 msgid "Invalid Snippet"
 msgstr "Neteisingas fragmentas"
 
 #: frappe/flow/knowledge/extract.py:100
-#, fuzzy
 msgid "Invalid Source"
 msgstr "Neteisingas šaltinis"
 
 #: frappe/studio/doctype/studio_page/copy_paste_handler.py:119
-#, fuzzy
 msgid "Invalid Studio App."
 msgstr "Neteisinga „Studio“ programa."
 
 #: frappe/studio/doctype/studio_page/copy_paste_handler.py:127
-#, fuzzy
 msgid "Invalid Studio Page."
 msgstr "Neteisingas studijos puslapis."
 
 #: frappe/flow/doctype/flow_agent/flow_agent.py:150
-#, fuzzy
 msgid "Invalid Sub-agent"
 msgstr "Negaliojantis subagentas"
 
 #: frappe/core/doctype/system_settings/system_settings.py:247
-#, fuzzy
 msgid "Invalid Submission Queue Timeout"
 msgstr "Neteisingas pateikimo eilės laiko limitas"
 
@@ -22696,32 +22480,26 @@ msgid "Invalid Table Fieldname"
 msgstr "Netinkamas lentelės lauko pavadinimas"
 
 #: frappe/flow/api/api.py:274
-#, fuzzy
 msgid "Invalid Target"
 msgstr "Neteisingas tikslas"
 
 #: frappe/flow/doctype/flow_trigger/flow_trigger.py:143
-#, fuzzy
 msgid "Invalid Template"
 msgstr "Neteisingas šablonas"
 
 #: frappe/flow/api/api.py:314 frappe/flow/doctype/flow_skill/flow_skill.py:94
-#, fuzzy
 msgid "Invalid Title"
 msgstr "Neteisingas pavadinimas"
 
 #: frappe/flow/api/api.py:214
-#, fuzzy
 msgid "Invalid Token"
 msgstr "Neteisingas žetonas"
 
 #: frappe/flow/doctype/flow_agent/flow_agent.py:139
-#, fuzzy
 msgid "Invalid Token Budget"
 msgstr "Neteisingas žetono biudžetas"
 
 #: frappe/flow/lib/agent.py:234 frappe/flow/lib/resolver.py:70
-#, fuzzy
 msgid "Invalid Tool"
 msgstr "Neteisingas įrankis"
 
@@ -22730,23 +22508,19 @@ msgid "Invalid Transition"
 msgstr "Negaliojantis perėjimas"
 
 #: frappe/flow/lib/trigger.py:93
-#, fuzzy
 msgid "Invalid Trigger"
 msgstr "Neteisingas trigeris"
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:147
-#, fuzzy
 msgid "Invalid Type"
 msgstr "Neteisingas tipas"
 
 #: frappe/utils/typst_emitter.py:977
-#, fuzzy
 msgid "Invalid Typst block"
 msgstr "Neteisingas „Typst“ blokas"
 
 #: frappe/printing/doctype/print_format/print_format.py:304
 #: frappe/printing/doctype/print_format/print_format.py:311
-#, fuzzy
 msgid "Invalid Typst markup"
 msgstr "Neteisingas „Typst“ žymėjimas"
 
@@ -22762,7 +22536,6 @@ msgid "Invalid Upload"
 msgstr "Neteisingas failo įkėlimas"
 
 #: frappe/flow/api/api.py:364 frappe/flow/api/api.py:592
-#, fuzzy
 msgid "Invalid User"
 msgstr "Neteisingas vartotojas"
 
@@ -22771,7 +22544,6 @@ msgid "Invalid User Name or Support Password. Please rectify and try again."
 msgstr "Netinkamas naudotojo vardas arba palaikymo slaptažodis. Ištaisykite ir bandykite dar kartą."
 
 #: frappe/flow/api/api.py:235
-#, fuzzy
 msgid "Invalid Value"
 msgstr "Neteisinga reikšmė"
 
@@ -22792,7 +22564,6 @@ msgstr "Netinkama „Webhook“ paslaptis"
 
 #: frappe/website/doctype/website_theme/website_theme.py:111
 #: frappe/website/doctype/website_theme/website_theme.py:121
-#, fuzzy
 msgid "Invalid Website Theme Name"
 msgstr "Neteisingas svetainės temos pavadinimas"
 
@@ -22821,7 +22592,6 @@ msgid "Invalid app"
 msgstr "Netinkama programa"
 
 #: frappe/studio/api.py:449
-#, fuzzy
 msgid "Invalid app name."
 msgstr "Neteisingas programos pavadinimas."
 
@@ -22836,12 +22606,10 @@ msgid "Invalid argument type: {0}. Only strings, numbers, dicts, and None are al
 msgstr "Netinkamas argumento tipas: {0}. Leidžiamos tik eilutės, skaičiai, dicts ir None."
 
 #: frappe/utils/print_format_generator.py:428
-#, fuzzy
 msgid "Invalid arguments"
 msgstr "Neteisingi argumentai"
 
 #: frappe/automation_engine/relationships.py:134
-#, fuzzy
 msgid "Invalid automation relationship definition"
 msgstr "Neteisingas automatizavimo ryšio apibrėžimas"
 
@@ -23607,9 +23375,8 @@ msgid "Italic"
 msgstr "Kursyvas"
 
 #: frappe/public/js/frappe/ui/sidebar/sidebar_manager.js:361
-#, fuzzy
 msgid "Item"
-msgstr "Be to"
+msgstr "Prekė"
 
 #. Label of the item_label (Data) field in DocType 'Navbar Item'
 #: frappe/core/doctype/navbar_item/navbar_item.json:23
@@ -23751,13 +23518,11 @@ msgid "Jinja"
 msgstr "Jinja"
 
 #: frappe/utils/jinja.py:141
-#, fuzzy
 msgid "Jinja Template Error"
 msgstr "„Jinja“ šablono klaida"
 
 #. Description of the 'Prompt Template' (Code) field in DocType 'Flow Trigger'
 #: frappe/flow/doctype/flow_trigger/flow_trigger.json:157
-#, fuzzy
 msgid "Jinja template rendered into the agent input. Only <code>doc</code> (its fields) and <code>now</code> are in scope, e.g. <code>Summarize {{ doc.doctype }} {{ doc.name }} and suggest next steps: {{ doc.description }}</code>"
 msgstr "„Jinja“ šablonas, pateiktas agento įvestyje. Taikymo srityje yra tik <code>doc</code> (jo laukai) ir <code>now</code>, pvz., <code>Apibendrinkite {{ doc.doctype }} {{ doc.name }} ir pasiūlykite tolesnius veiksmus: {{ doc.description }}</code>"
 
@@ -23915,7 +23680,7 @@ msgid "Keep Gravatar URLs"
 msgstr "Saugoti „Gravatar“ URL adresus"
 
 #: frappe/core/doctype/data_import/data_import.js:2450
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Keep Row {0}, Skip Rest"
 msgstr "Išsaugoti eilutę {0}, praleisti likusią dalį"
 
@@ -23932,7 +23697,6 @@ msgstr "Kiekvieną įrašą ribokite iki {0} simbolių — padalinkite jį arba 
 #: flow/frontend/src/pages/RecordForm.vue:160
 #: flow/harness/ui/core/src/components/SettingsPresets.vue:236
 #: flow/harness/ui/core/src/components/SettingsSkills.vue:295
-#, fuzzy
 msgid "Keep editing"
 msgstr "Tęsk redagavimą"
 
@@ -24028,12 +23792,10 @@ msgid "Kh"
 msgstr "Kh"
 
 #: frappe/public/js/frappe/ui/sidebar/sidebar_manager.js:341
-#, fuzzy
 msgid "Kind"
-msgstr "Vaikas"
+msgstr "Tipas"
 
 #: flow/frontend/src/settings/specs.js:230
-#, fuzzy
 msgid "Know-how the agent can use when a task calls for it."
 msgstr "Žinios ir įgūdžiai, kuriais agentas gali pasinaudoti, kai to reikalauja užduotis."
 
@@ -24048,7 +23810,6 @@ msgstr "Žinios ir įgūdžiai, kuriais agentas gali pasinaudoti, kai to reikala
 #: frappe/flow/doctype/flow_agent/flow_agent.json:159
 #: frappe/flow/sidebar/flow/flow.json:97
 #: frappe/flow/workspace/flow/flow.json:68
-#, fuzzy
 msgid "Knowledge"
 msgstr "Žinios"
 
@@ -25667,18 +25428,15 @@ msgstr "Kraunama..."
 
 #: flow/harness/ui/core/src/components/ChatHistory.vue:82
 #: flow/harness/ui/core/src/components/LoadingState.vue:5
-#, fuzzy
 msgid "Loading…"
 msgstr "Įkeliama…"
 
 #: flow/harness/ui/core/src/components/ProvidersDialog.vue:92
-#, fuzzy
 msgid "Local Ollama"
-msgstr "Vietinis skambutis"
+msgstr "Local Ollama"
 
 #: frappe/desk/page/profile/profile.vue:325
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:667
-#, fuzzy
 msgid "Locale"
 msgstr "Vieta"
 
@@ -25690,9 +25448,8 @@ msgid "Location"
 msgstr "Vieta"
 
 #: frappe/core/page/component_explorer/component_explorer.js:1602
-#, fuzzy
 msgid "Locked steps"
-msgstr "Užrakinti laipteliai"
+msgstr "Užrakinti žingsniai"
 
 #. Label of the log (Code) field in DocType 'Package Import'
 #: frappe/core/doctype/package_import/package_import.json:31
@@ -25838,7 +25595,7 @@ msgid "Login to view"
 msgstr "Prisijunkite norėdami peržiūrėti"
 
 #: frappe/templates/emails/login_with_email_link.html:5
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Login to {0}"
 msgstr "Prisijunkite prie {0}"
 
@@ -25881,7 +25638,7 @@ msgid "Login with {0}"
 msgstr "Prisijungti naudojant {0}"
 
 #: frappe/utils/oauth.py:182
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Login with {0} is not enabled"
 msgstr "Prisijungimas su {0} nėra įjungtas"
 
@@ -25937,7 +25694,6 @@ msgid "Logs to Clear"
 msgstr "Žurnalai išvalymui"
 
 #: frappe/core/page/component_explorer/component_explorer.js:831
-#, fuzzy
 msgid "Long"
 msgstr "Ilgas"
 
@@ -26111,7 +25867,6 @@ msgstr "Netinkamai suformuota adreso antraštė"
 
 #: flow/harness/ui/core/src/components/ChatHeader.vue:92
 #: frappe/public/js/frappe/views/workspace/workspace.js:319
-#, fuzzy
 msgid "Manage"
 msgstr "Valdyti"
 
@@ -26125,28 +25880,23 @@ msgstr "Tvarkyti sąskaitas"
 
 #: frappe/public/js/frappe/ui/sidebar/dock_manager.js:73
 #: frappe/public/js/frappe/ui/sidebar/sidebar.js:464
-#, fuzzy
 msgid "Manage Dock"
 msgstr "„Dock“ valdymas"
 
 #: frappe/public/js/frappe/list/list_filter/list_filter_menu.js:61
 #: frappe/public/js/frappe/list/list_filter/manage_layouts_dialog.js:11
-#, fuzzy
 msgid "Manage Layouts"
 msgstr "Tvarkyti išdėstymus"
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:596
-#, fuzzy
 msgid "Manage Workspaces"
 msgstr "Darbo vietų valdymas"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/global_search.js:43
-#, fuzzy
 msgid "Manage priority"
 msgstr "Prioriteto valdymas"
 
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:310
-#, fuzzy
 msgid "Manage your profile information and display picture."
 msgstr "Valdykite savo profilio informaciją ir profilio nuotrauką."
 
@@ -26326,12 +26076,10 @@ msgid "Mark as leaf"
 msgstr "Pažymėti kaip lapą (leaf)"
 
 #: frappe/desk/page/notifications/notifications.vue:190
-#, fuzzy
 msgid "Mark as read"
 msgstr "Pažymėti kaip perskaitytą"
 
 #: frappe/desk/page/notifications/notifications.vue:68
-#, fuzzy
 msgid "Mark every notification as read?"
 msgstr "Pažymėti visus pranešimus kaip perskaitytus?"
 
@@ -28301,7 +28049,6 @@ msgid "New value to be set"
 msgstr "Naujas vertė nustatymui"
 
 #: flow/harness/ui/core/src/components/SessionSidebar.vue:82
-#, fuzzy
 msgid "New workspace"
 msgstr "Nauja darbo erdvė"
 
@@ -28333,7 +28080,7 @@ msgid "New {0} Created"
 msgstr "Sukurta nauja(s) {0}"
 
 #: ui/src/components/EmailAccounts/AccountAdd.vue:183
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "New {0} account"
 msgstr "Nauja {0} paskyra"
 
@@ -28438,9 +28185,8 @@ msgstr "Kitas ketvirtis"
 
 #. Label of the next_run (Datetime) field in DocType 'Automation Flow'
 #: frappe/automation/doctype/automation_flow/automation_flow.json:153
-#, fuzzy
 msgid "Next Run"
-msgstr "Kitas bėgimas"
+msgstr "Kitas vykdymas"
 
 #. Label of the next_schedule_date (Date) field in DocType 'Auto Repeat'
 #: frappe/automation/doctype/auto_repeat/auto_repeat.json:110
@@ -28487,17 +28233,15 @@ msgstr "Kitas spustelėjus"
 
 #: frappe/public/js/frappe/form/grid_pagination.js:136
 #: frappe/public/js/frappe/ui/print_preview_bar.js:37
-#, fuzzy
 msgid "Next page"
 msgstr "Kitas puslapis"
 
 #: frappe/core/page/component_explorer/component_explorer.js:1676
-#, fuzzy
 msgid "Next step"
 msgstr "Kitas žingsnis"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/naming.js:129
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Next: {0}"
 msgstr "Toliau: {0}"
 
@@ -28583,7 +28327,6 @@ msgid "No Email Accounts Assigned"
 msgstr "Nėra priskirtų el. pašto paskyrų"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/email_template.js:72
-#, fuzzy
 msgid "No Email Templates found"
 msgstr "Nerasta jokių el. laiškų šablonų"
 
@@ -28610,13 +28353,11 @@ msgid "No Google Calendar Event to sync."
 msgstr "Nėra sinchronizuojamo „Google“ kalendoriaus įvykio."
 
 #: frappe/flow/lib/model.py:88
-#, fuzzy
 msgid "No Grove Key"
-msgstr "„No Grove Key“"
+msgstr "Nėra „Grove Key“"
 
 #: frappe/public/js/print_format_builder/components/inspector/HtmlBlockRows.vue:3
 #: frappe/public/js/print_format_builder/components/inspector/LetterHeadZoneInspector.vue:34
-#, fuzzy
 msgid "No HTML content yet."
 msgstr "Kol kas nėra HTML turinio."
 
@@ -28629,12 +28370,10 @@ msgid "No Images"
 msgstr "Nėra vaizdų"
 
 #: frappe/public/js/frappe/views/kanban_v2/kanban_page.js:365
-#, fuzzy
 msgid "No Kanban Board specified."
-msgstr "Kanban lentelė nenurodyta."
+msgstr "Kanban lenta nenurodyta."
 
 #: frappe/flow/knowledge/retriever.py:60
-#, fuzzy
 msgid "No Knowledge Base"
 msgstr "Nėra žinių bazės"
 
@@ -28669,7 +28408,6 @@ msgid "No Name Specified for {0}"
 msgstr "Nenurodytas {0} pavadinimas"
 
 #: frappe/public/js/frappe/ui/notifications/notifications.js:384
-#, fuzzy
 msgid "No New Notifications"
 msgstr "Naujų pranešimų nėra"
 
@@ -28690,7 +28428,6 @@ msgid "No Preview Available"
 msgstr "Peržiūra nepasiekiama"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/print_format.js:105
-#, fuzzy
 msgid "No Print Formats found"
 msgstr "Nerasta spausdinimo formatų"
 
@@ -28707,7 +28444,6 @@ msgid "No Results"
 msgstr "Rezultatų nėra"
 
 #: frappe/core/doctype/role/role.js:173
-#, fuzzy
 msgid "No Role Profiles include this role."
 msgstr "Nė viename pareigybės aprašyme nėra nurodyta ši pareigybė."
 
@@ -28732,33 +28468,28 @@ msgid "No Upcoming Events"
 msgstr "Nėra būsimų įvykių"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/workflow.js:64
-#, fuzzy
 msgid "No Workflows found"
 msgstr "Nerasta jokių darbo eigų"
 
 #: frappe/public/js/frappe/form/doctype_settings/list_panel.js:275
 #: frappe/public/js/frappe/form/doctype_settings/registry.js:127
-#, fuzzy
 msgid "No access"
 msgstr "Prieiga uždrausta"
 
 #: frappe/public/js/frappe/data_import/import_tree_preview.js:524
-#, fuzzy
 msgid "No actions available"
 msgstr "Nėra galimų veiksmų"
 
 #: frappe/www/login.py:177
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "No active user found with email address {0}"
 msgstr "Nerasta nė vieno aktyvaus vartotojo, kurio el. pašto adresas būtų {0}"
 
 #: frappe/public/js/frappe/form/templates/address_list.html:28
-#, fuzzy
 msgid "No addresses added yet"
 msgstr "Adresų dar nėra"
 
 #: flow/frontend/src/chat/AgentPalette.vue:32
-#, fuzzy
 msgid "No agents found"
 msgstr "Agentų nerasta"
 
@@ -28779,19 +28510,16 @@ msgid "No automatic optimization suggestions available."
 msgstr "Automatinio optimizavimo pasiūlymų nėra."
 
 #: frappe/public/js/frappe/data_import/import_tree_preview.js:554
-#, fuzzy
 msgid "No available parents"
-msgstr "Tėvų nėra"
+msgstr "Nėra tėvų (elementų)"
 
 #: frappe/public/js/print_format_builder/components/editor/FieldPreviewBarcode.vue:20
-#, fuzzy
 msgid "No barcode value — set one in the panel"
 msgstr "Nėra brūkšninio kodo reikšmės — nustatykite ją skydelyje"
 
 #: frappe/public/js/frappe/views/kanban_v2/kanban_page.js:1197
-#, fuzzy
 msgid "No cards to group."
-msgstr "Nėra kortų, kurias būtų galima sugrupuoti."
+msgstr "Nėra kortelių, kurias būtų galima sugrupuoti."
 
 #: frappe/public/js/frappe/form/save.js:40
 msgid "No changes in document"
@@ -28814,27 +28542,22 @@ msgid "No changes to update"
 msgstr "Atnaujinimo pakeitimų nėra"
 
 #: frappe/public/js/frappe/views/dashboard/dashboard_view.js:198
-#, fuzzy
 msgid "No charts or cards yet"
 msgstr "Kol kas nėra jokių diagramų ar kortelių"
 
 #: flow/harness/ui/core/src/components/ChatSearch.vue:31
-#, fuzzy
 msgid "No chats match"
 msgstr "Nerasta atitikmenų"
 
 #: flow/harness/ui/core/src/components/ChatHistory.vue:83
-#, fuzzy
 msgid "No chats yet"
 msgstr "Kol kas nėra pokalbių"
 
 #: flow/harness/ui/core/src/components/SessionSidebar.vue:271
-#, fuzzy
 msgid "No chats yet — start one."
 msgstr "Dar nėra pokalbių — pradėkite pokalbį."
 
 #: frappe/public/js/print_format_builder/components/editor/FieldChip.vue:87
-#, fuzzy
 msgid "No columns configured"
 msgstr "Nėra sukonfigūruotų stulpelių"
 
@@ -28843,17 +28566,15 @@ msgid "No comments yet."
 msgstr "Komentarų dar nėra."
 
 #: frappe/core/page/component_explorer/component_explorer.js:2840
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "No components match \"{0}\""
 msgstr "Nėra komponentų, atitinkančių „{0}“"
 
 #: frappe/public/js/frappe/form/templates/contact_list.html:46
-#, fuzzy
 msgid "No contact details"
 msgstr "Nėra kontaktinių duomenų"
 
 #: frappe/public/js/frappe/form/templates/contact_list.html:54
-#, fuzzy
 msgid "No contacts added yet"
 msgstr "Kol kas nėra pridėtų kontaktų"
 
@@ -28862,7 +28583,6 @@ msgid "No contacts linked to document"
 msgstr "Nėra su dokumentu susietų kontaktų"
 
 #: frappe/flow/knowledge/extract.py:100
-#, fuzzy
 msgid "No content fields configured."
 msgstr "Nėra sukonfigūruotų turinio laukų."
 
@@ -28872,12 +28592,11 @@ msgid "No currency fields in {0}"
 msgstr "Nėra valiutos laukų {0}"
 
 #: frappe/core/page/dashboard_view/dashboard_view.js:107
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "No dashboard named {0}"
 msgstr "Nėra prietaisų skydelio pavadinimu {0}"
 
 #: frappe/public/js/frappe/ui/components/stat_card.js:70
-#, fuzzy
 msgid "No data"
 msgstr "Duomenų nėra"
 
@@ -28890,7 +28609,6 @@ msgid "No data to perform this action"
 msgstr "Nėra duomenų, reikalingų šiai veiksmui atlikti"
 
 #: frappe/public/js/frappe/widgets/chart_widget.js:833
-#, fuzzy
 msgid "No data yet"
 msgstr "Duomenų dar nėra"
 
@@ -28899,12 +28617,10 @@ msgid "No default Address Template found. Please create a new one from Setup > P
 msgstr "Nerasta numatytojo adreso šablono. Sukurkite naują iš Nustatymai > Spausdinimas ir prekės ženklo kūrimas > Adreso šablonas."
 
 #: frappe/studio/components.py:18
-#, fuzzy
 msgid "No definition"
 msgstr "Apibrėžimo nėra"
 
 #: frappe/core/page/component_explorer/component_explorer.js:816
-#, fuzzy
 msgid "No delay"
 msgstr "Be vėlavimo"
 
@@ -30192,7 +29908,7 @@ msgid "Notifications you have read collect here."
 msgstr "Čia kaupiasi jūsų perskaityti pranešimai."
 
 #: frappe/automation_engine/actions/core.py:295
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Notified {0}"
 msgstr "Pranešta {0}"
 
@@ -30340,7 +30056,6 @@ msgid "Number of onsite backups"
 msgstr "Vietinių atsarginių kopijų skaičius"
 
 #: frappe/public/js/frappe/form/controls/text_editor.js:320
-#, fuzzy
 msgid "Numbered list"
 msgstr "Numeruotas sąrašas"
 
@@ -37780,12 +37495,11 @@ msgstr "Taisyklės su didesniu prioriteto numeriu bus taikomos pirmiausia."
 #: frappe/core/page/component_explorer/component_explorer.js:2734
 #: frappe/flow/doctype/flow_session_attachment/flow_session_attachment.json:44
 #: frappe/flow/doctype/flow_session_message/flow_session_message.json:49
-#, fuzzy
 msgid "Run"
 msgstr "Paleisti"
 
 #: frappe/flow/daemon/callback.py:224
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Run \"{0}\" on {1}"
 msgstr "Vykdyti „{0}“ {1}"
 
@@ -38129,12 +37843,10 @@ msgid "Same Field is entered more than once"
 msgstr "Tas pats laukas įvestas daugiau nei vieną kartą"
 
 #: frappe/public/js/print_format_builder/components/VersionHistory.vue:16
-#, fuzzy
 msgid "Same as what prints"
 msgstr "Tas pats, kas spausdinama"
 
 #: frappe/core/page/component_explorer/component_explorer.js:1957
-#, fuzzy
 msgid "Same id updates in place"
 msgstr "Įdiegtas to paties identifikatoriaus atnaujinimas"
 
@@ -38300,12 +38012,10 @@ msgid "Save on Completion"
 msgstr "Išsaugoti užbaigimo metu"
 
 #: frappe/printing/doctype/letter_head/letter_head.js:36
-#, fuzzy
 msgid "Save the Letter Head to preview your changes."
 msgstr "Išsaugokite laiško antraštę, kad galėtumėte peržiūrėti pakeitimus."
 
 #: frappe/flow/doctype/flow_model/flow_model.js:14
-#, fuzzy
 msgid "Save the document before testing the connection."
 msgstr "Prieš tikrindami ryšį, išsaugokite dokumentą."
 
@@ -38318,18 +38028,15 @@ msgid "Save the document."
 msgstr "Išsaugokite dokumentą."
 
 #: frappe/core/doctype/role/role.js:137
-#, fuzzy
 msgid "Save the role first to view this information."
 msgstr "Norėdami peržiūrėti šią informaciją, pirmiausia išsaugokite vaidmenį."
 
 #: frappe/public/js/print_format_builder/components/inspector/FieldInspector.vue:102
-#, fuzzy
 msgid "Save version"
 msgstr "Išsaugoti versiją"
 
 #: frappe/core/doctype/data_import/data_import.js:1354
 #: frappe/public/js/data_import_wizard.bundle.js:1256
-#, fuzzy
 msgid "Save your changes before importing."
 msgstr "Prieš importuodami išsaugokite pakeitimus."
 
@@ -38691,7 +38398,6 @@ msgid "Scripts"
 msgstr "Skriptai"
 
 #: flow/harness/ui/core/src/components/MessageList.vue:158
-#, fuzzy
 msgid "Scroll to bottom"
 msgstr "Pereikite į puslapio apačią"
 
@@ -38735,23 +38441,19 @@ msgid "Search"
 msgstr "Paieška"
 
 #: frappe/core/page/component_explorer/component_explorer.js:254
-#, fuzzy
 msgid "Search 143 items..."
-msgstr "Ieškoma 143 elementų..."
+msgstr "Ieškoma 143 elementai…"
 
 #: frappe/core/page/component_explorer/component_explorer.js:149
-#, fuzzy
 msgid "Search 412 accounts..."
 msgstr "Ieškoti 412 paskyrų..."
 
 #. Label of the search_api_key (Password) field in DocType 'Flow Settings'
 #: frappe/flow/doctype/flow_settings/flow_settings.json:39
-#, fuzzy
 msgid "Search API Key"
 msgstr "Paieškos API raktas"
 
 #: flow/frontend/src/settings/specs.js:684
-#, fuzzy
 msgid "Search API key"
 msgstr "Ieškoti API rakto"
 
@@ -38775,7 +38477,6 @@ msgstr "Paieškos prioritetai"
 
 #. Label of the search_provider (Select) field in DocType 'Flow Settings'
 #: frappe/flow/doctype/flow_settings/flow_settings.json:32
-#, fuzzy
 msgid "Search Provider"
 msgstr "Paieškos paslaugos teikėjas"
 
@@ -38785,12 +38486,10 @@ msgstr "Paieškos rezultatai"
 
 #. Label of the search_type (Select) field in DocType 'Flow Knowledge Settings'
 #: frappe/flow/doctype/flow_knowledge_settings/flow_knowledge_settings.json:40
-#, fuzzy
 msgid "Search Type"
 msgstr "Paieškos tipas"
 
 #: flow/frontend/src/chat/AgentPicker.vue:16
-#, fuzzy
 msgid "Search agents…"
 msgstr "Paieškos agentai…"
 
@@ -38799,7 +38498,6 @@ msgid "Search by filename or extension"
 msgstr "Paieška pagal failo pavadinimą arba plėtinį"
 
 #: frappe/public/js/frappe/list/list_filter/layout_field_selector.js:257
-#, fuzzy
 msgid "Search by label or field name"
 msgstr "Paieška pagal etiketę arba lauko pavadinimą"
 
@@ -38807,22 +38505,18 @@ msgstr "Paieška pagal etiketę arba lauko pavadinimą"
 #: flow/harness/ui/core/src/components/ChatSearch.vue:7
 #: flow/harness/ui/core/src/components/ChatSearch.vue:15
 #: flow/harness/ui/core/src/components/SessionSidebar.vue:382
-#, fuzzy
 msgid "Search chats"
 msgstr "Ieškoti pokalbių"
 
 #: flow/harness/ui/core/src/components/ChatHistory.vue:27
-#, fuzzy
 msgid "Search chats…"
 msgstr "Ieškoti pokalbių…"
 
 #: frappe/core/page/component_explorer/component_explorer.js:100
-#, fuzzy
 msgid "Search customers..."
 msgstr "Ieškoti klientų..."
 
 #: ui/src/components/EmailAccounts/AccountFields.vue:80
-#, fuzzy
 msgid "Search email domains"
 msgstr "Ieškoti el. pašto domenų"
 
@@ -38843,7 +38537,6 @@ msgstr "Atnaujinti paieškos laukeliai."
 
 #: frappe/public/js/form_builder/components/AddFieldButton.vue:20
 #: frappe/public/js/frappe/ui/filters/field_select.js:18
-#, fuzzy
 msgid "Search fields..."
 msgstr "Paieškos laukeliai..."
 
@@ -38852,7 +38545,6 @@ msgid "Search fieldtypes..."
 msgstr "Ieškoti laukų tipų..."
 
 #: flow/harness/ui/core/src/components/FilesBar.vue:27
-#, fuzzy
 msgid "Search files"
 msgstr "Ieškoti failų"
 
@@ -38877,12 +38569,10 @@ msgid "Search for {0}"
 msgstr "Ieškoti {0}"
 
 #: frappe/desk/page/search/search.vue:157
-#, fuzzy
 msgid "Search is turned off for you"
 msgstr "Jums paieška yra išjungta"
 
 #: flow/harness/ui/core/src/components/ModelPalette.vue:33
-#, fuzzy
 msgid "Search models…"
 msgstr "Ieškoti modelių…"
 
@@ -38893,12 +38583,10 @@ msgstr "Ieškokite arba įveskite komandą"
 
 #: flow/frontend/src/chat/setup/PickModel.vue:13
 #: flow/frontend/src/settings/ModelsPanel.vue:77
-#, fuzzy
 msgid "Search or type a model id"
 msgstr "Ieškokite arba įveskite modelio identifikatorių"
 
 #: flow/harness/ui/core/src/components/PresetButton.vue:26
-#, fuzzy
 msgid "Search presets…"
 msgstr "Ieškoti nustatymų…"
 
@@ -38911,9 +38599,8 @@ msgid "Search results for"
 msgstr "Paieškos rezultatai"
 
 #: flow/frontend/src/chat/SkillPicker.vue:16
-#, fuzzy
 msgid "Search skills…"
-msgstr "Paieškos įgūdžiai…"
+msgstr "Ieškoti įgūdžių…"
 
 #: frappe/website/js/website.js:445
 msgid "Search the docs (Press / to focus)"
@@ -38940,61 +38627,50 @@ msgid "Search..."
 msgstr "Paieška..."
 
 #: frappe/core/page/component_explorer/component_explorer.js:1079
-#, fuzzy
 msgid "Searchable multi-select (search in the header, a count in the footer)"
 msgstr "Paieškos funkcija su galimybe pasirinkti kelis elementus (paieška antraštėje, skaičius apačioje)"
 
 #: flow/frontend/src/chat/toolMeta.js:137
-#, fuzzy
 msgid "Searched attachments"
 msgstr "Ieškoti priedų"
 
 #: flow/harness/ui/core/src/transcript.js:364
-#, fuzzy
 msgid "Searched code"
 msgstr "Ieškotas kodas"
 
 #: flow/frontend/src/chat/toolMeta.js:130
-#, fuzzy
 msgid "Searched knowledge"
 msgstr "Ieškotos žinios"
 
 #: flow/frontend/src/chat/toolMeta.js:144
-#, fuzzy
 msgid "Searched the docs"
 msgstr "Išnaršiau dokumentus"
 
 #: flow/harness/ui/core/src/transcript.js:369
-#, fuzzy
 msgid "Searched the web"
 msgstr "Ieškojau internete"
 
 #: frappe/public/js/frappe/ui/toolbar/search.js:385
 msgid "Searching ..."
-msgstr "Paieška ..."
+msgstr "Ieškoma…"
 
 #: flow/frontend/src/chat/toolMeta.js:136
-#, fuzzy
 msgid "Searching attachments"
 msgstr "Priedų paieška"
 
 #: flow/harness/ui/core/src/transcript.js:348
-#, fuzzy
 msgid "Searching code"
 msgstr "Kodo paieška"
 
 #: flow/frontend/src/chat/toolMeta.js:129
-#, fuzzy
 msgid "Searching knowledge"
 msgstr "Žinių paieška"
 
 #: flow/frontend/src/chat/toolMeta.js:143
-#, fuzzy
 msgid "Searching the docs"
 msgstr "Dokumentų paieška"
 
 #: flow/harness/ui/core/src/transcript.js:353
-#, fuzzy
 msgid "Searching the web"
 msgstr "Paieška internete"
 
@@ -40026,9 +39702,8 @@ msgstr "Atskyriklis"
 
 #. Label of the seq (Int) field in DocType 'Flow Session Message'
 #: frappe/flow/doctype/flow_session_message/flow_session_message.json:57
-#, fuzzy
 msgid "Seq"
-msgstr "Ieškoti"
+msgstr "Nr."
 
 #. Label of the seq (Int) field in DocType 'Recorder Event'
 #: frappe/core/doctype/recorder_event/recorder_event.json:81
@@ -40058,12 +39733,10 @@ msgid "Series Updated for {}"
 msgstr "Serija atnaujinta {}"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/naming.js:208
-#, fuzzy
 msgid "Series added"
 msgstr "Pridėta serija"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/naming.js:187
-#, fuzzy
 msgid "Series already exists"
 msgstr "Serija jau egzistuoja"
 
@@ -40095,7 +39768,6 @@ msgstr "Serija {0} jau panaudota {1}"
 
 #. Option for the 'Type' (Select) field in DocType 'Flow Tool'
 #: frappe/flow/doctype/flow_tool/flow_tool.json:54
-#, fuzzy
 msgid "Server"
 msgstr "Serveris"
 
@@ -40116,7 +39788,6 @@ msgstr "Serverio IP"
 
 #. Label of the server_name (Data) field in DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json:911
-#, fuzzy
 msgid "Server Name"
 msgstr "Serverio pavadinimas"
 
@@ -40219,7 +39890,6 @@ msgstr "Paslauga"
 #. Label of the session (Link) field in DocType 'Studio AI Message'
 #: frappe/flow/doctype/flow_run/flow_run.json:40
 #: frappe/studio/doctype/studio_ai_message/studio_ai_message.json:24
-#, fuzzy
 msgid "Session"
 msgstr "Sesija"
 
@@ -40268,12 +39938,10 @@ msgid "Session Expiry must be in format {0}"
 msgstr "Sesijos galiojimo laikas turi būti {0} formato"
 
 #: frappe/flow/api/api.py:505
-#, fuzzy
 msgid "Session is required."
 msgstr "Reikia prisijungti."
 
 #: frappe/flow/api/api.py:168
-#, fuzzy
 msgid "Session or agent is required."
 msgstr "Reikalinga sesija arba agentas."
 
@@ -40421,7 +40089,6 @@ msgid "Set as Default"
 msgstr "Nustatyti kaip numatytąjį"
 
 #: frappe/printing/page/print/print.js:374
-#, fuzzy
 msgid "Set as Default Format"
 msgstr "Nustatyti kaip numatytąjį formatą"
 
@@ -40430,17 +40097,14 @@ msgid "Set as Default Theme"
 msgstr "Nustatyti kaip numatytąją temą"
 
 #: frappe/public/js/frappe/utils/address_and_contact.js:178
-#, fuzzy
 msgid "Set as Primary"
 msgstr "Nustatyti kaip pagrindinį"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/print_format.js:171
-#, fuzzy
 msgid "Set as default"
 msgstr "Nustatyti kaip numatytąjį"
 
 #: frappe/automation_engine/actions/core.py:63
-#, fuzzy
 msgid "Set at least one field"
 msgstr "Nurodykite bent vieną lauką"
 
@@ -40608,7 +40272,7 @@ msgid "Set {0} to search"
 msgstr "Nustatykite {0}, kad būtų atlikta paieška"
 
 #: frappe/public/js/frappe/views/kanban_v2/kanban_page.js:1439
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Set {0}…"
 msgstr "Nustatyti {0}…"
 
@@ -48499,7 +48163,6 @@ msgid "Untitled Column"
 msgstr "Stulpelis be pavadinimo"
 
 #: frappe/flow/api/api.py:582
-#, fuzzy
 msgid "Untitled chat"
 msgstr "Pokalbis be pavadinimo"
 
@@ -48530,7 +48193,6 @@ msgstr "Išpakuojami failai…"
 
 #. Option for the 'Feedback Rating' (Select) field in DocType 'Flow Run'
 #: frappe/flow/doctype/flow_run/flow_run.json:211
-#, fuzzy
 msgid "Up"
 msgstr "Aukštyn"
 
@@ -48591,7 +48253,6 @@ msgid "Update Hooks Resolution Order"
 msgstr "Atnaujinti „Hooks“ rezoliucijos tvarką"
 
 #: frappe/core/page/dashboard_view/dashboard_view.js:138
-#, fuzzy
 msgid "Update Insights to v3.50 or later to use them."
 msgstr "Norėdami naudotis „Insights“, atnaujinkite programą iki versijos 3.50 ar naujesnės."
 
@@ -48680,12 +48341,10 @@ msgid "Updated To A New Version 🎉"
 msgstr "Atnaujinta į naują versiją 🎉"
 
 #: flow/frontend/src/settings/specs.js:581
-#, fuzzy
 msgid "Updated once a day."
 msgstr "Atnaujinama kartą per dieną."
 
 #: flow/frontend/src/chat/toolMeta.js:80
-#, fuzzy
 msgid "Updated records"
 msgstr "Atnaujinti įrašai"
 
@@ -48729,7 +48388,6 @@ msgid "Updating naming series options"
 msgstr "Pavadinimų serijų parinkčių atnaujinimas"
 
 #: flow/frontend/src/chat/toolMeta.js:79
-#, fuzzy
 msgid "Updating records"
 msgstr "Įrašų atnaujinimas"
 
@@ -48752,7 +48410,6 @@ msgid "Updating {0} of {1}, {2}"
 msgstr "Atnaujinima {0} iš {1}, {2}"
 
 #: frappe/core/page/component_explorer/component_explorer.js:2111
-#, fuzzy
 msgid "Updating..."
 msgstr "Atnaujinama..."
 
@@ -48788,12 +48445,12 @@ msgid "Upload file"
 msgstr "Įkelti failą"
 
 #: frappe/public/js/frappe/form/upload_first.js:12
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Upload files for {0}"
 msgstr "Įkelti failus, skirtus {0}"
 
 #: frappe/public/js/frappe/form/grid_import.js:133
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Upload {0}"
 msgstr "Įkelti {0}"
 
@@ -48803,12 +48460,10 @@ msgid "Upload {0} files"
 msgstr "Įkelti {0} failų"
 
 #: frappe/public/js/frappe/list/attachment_queue_review.js:136
-#, fuzzy
 msgid "Uploaded"
 msgstr "Įkelta"
 
 #: frappe/public/js/frappe/list/attachment_queue_review.js:131
-#, fuzzy
 msgid "Uploaded By"
 msgstr "Įkėlė"
 
@@ -48823,7 +48478,7 @@ msgid "Uploaded To Google Drive"
 msgstr "Įkelta į „Google“ diską"
 
 #: flow/frontend/src/settings/FieldControl.vue:58
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Uploading {0}%"
 msgstr "Įkeliama {0} %"
 
@@ -48834,14 +48489,14 @@ msgstr "Upsert"
 #: flow/harness/ui/core/src/components/ModelPalette.vue:74
 #: frappe/public/js/frappe/form/controls/autocomplete_combobox.js:143
 #: frappe/public/js/frappe/form/controls/multiselect_combobox.js:310
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Use \"{0}\""
 msgstr "Naudokite „{0}“"
 
 #. Description of the 'Value to Validate' (Data) field in DocType 'Onboarding
 #. Step'
 #: frappe/desk/doctype/onboarding_step/onboarding_step.json:121
-#, fuzzy, python-format
+#, python-format
 msgid "Use % for any non empty value."
 msgstr "Jei reikšmė nėra tuščia, naudokite simbolį „%“."
 
@@ -48860,9 +48515,8 @@ msgstr "Naudoti ASCII kodavimą slaptažodžiui"
 
 #. Label of the use_classic_charts (Check) field in DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json:933
-#, fuzzy
 msgid "Use Classic Charts"
-msgstr "Naudokite klasikinius grafikus"
+msgstr "Naudoti klasikinius grafikus"
 
 #. Label of the use_first_day_of_period (Check) field in DocType 'Auto Email
 #. Report'
@@ -48921,14 +48575,12 @@ msgid "Use SSL"
 msgstr "Naudoti SSL"
 
 #: ui/src/components/EmailAccounts/AccountFields.vue:102
-#, fuzzy
 msgid "Use SSL for incoming"
 msgstr "Įeinantiems duomenims naudokite SSL"
 
 #: ui/src/components/EmailAccounts/AccountFields.vue:124
-#, fuzzy
 msgid "Use SSL for outgoing"
-msgstr "Išeinančiam duomenų srautui naudokite SSL"
+msgstr "Išeinantiems duomenims naudokite SSL"
 
 #. Label of the use_starttls (Check) field in DocType 'Email Account'
 #. Label of the use_starttls (Check) field in DocType 'Email Domain'
@@ -48938,7 +48590,6 @@ msgid "Use STARTTLS"
 msgstr "Naudoti STARTTLS"
 
 #: ui/src/components/EmailAccounts/AccountFields.vue:106
-#, fuzzy
 msgid "Use STARTTLS for incoming"
 msgstr "Įeinantiems duomenims naudokite STARTTLS"
 
@@ -48950,7 +48601,6 @@ msgid "Use TLS"
 msgstr "Naudoti TLS"
 
 #: ui/src/components/EmailAccounts/AccountFields.vue:126
-#, fuzzy
 msgid "Use TLS for outgoing"
 msgstr "Išeinančiam duomenų srautui naudokite TLS"
 
@@ -48967,7 +48617,6 @@ msgid "Use ampersand to match multiple terms"
 msgstr "Naudokite simbolį „&“, jei norite rasti kelis terminus"
 
 #: flow/frontend/src/chat/setup/PickModel.vue:28
-#, fuzzy
 msgid "Use another provider"
 msgstr "Pasinaudokite kito paslaugų teikėjo paslaugomis"
 
@@ -49635,7 +49284,6 @@ msgid "Value"
 msgstr "Vertė"
 
 #: frappe/core/page/component_explorer/component_explorer.js:1773
-#, fuzzy
 msgid "Value + caption"
 msgstr "Vertė + antraštė"
 
@@ -49758,25 +49406,21 @@ msgid "Values Changed"
 msgstr "Pakeistos vertės"
 
 #: frappe/public/js/frappe/ui/filters/filter.js:517
-#, fuzzy
 msgid "Values, comma separated"
 msgstr "Reikšmės, atskirtos kableliais"
 
 #. Label of the variable_name (Data) field in DocType 'Studio Page Variable'
 #: frappe/studio/doctype/studio_page_variable/studio_page_variable.json:17
-#, fuzzy
 msgid "Variable Name"
 msgstr "Kintamojo pavadinimas"
 
 #. Label of the variable_type (Select) field in DocType 'Studio Page Variable'
 #: frappe/studio/doctype/studio_page_variable/studio_page_variable.json:24
-#, fuzzy
 msgid "Variable Type"
 msgstr "Kintamojo tipas"
 
 #. Label of the variables (Table) field in DocType 'Studio Page'
 #: frappe/studio/doctype/studio_page/studio_page.json:109
-#, fuzzy
 msgid "Variables"
 msgstr "Kintamieji"
 
@@ -49790,14 +49434,12 @@ msgstr "Variantai"
 #. Option for the 'Search Type' (Select) field in DocType 'Flow Knowledge
 #. Settings'
 #: frappe/flow/doctype/flow_knowledge_settings/flow_knowledge_settings.json:41
-#, fuzzy
 msgid "Vector"
 msgstr "Vektorius"
 
 #. Description of the 'Embedding Dimension' (Int) field in DocType 'Flow
 #. Knowledge Settings'
 #: frappe/flow/doctype/flow_knowledge_settings/flow_knowledge_settings.json:25
-#, fuzzy
 msgid "Vector width of the embedding model. Detected automatically when the embedding model is saved."
 msgstr "Įterpimo modelio vektoriaus plotis. Nustatomas automatiškai, kai įterpimo modelis išsaugomas."
 
@@ -49948,7 +49590,6 @@ msgid "View Full Log"
 msgstr "Peržiūrėti visą žurnalą"
 
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:313
-#, fuzzy
 msgid "View Full Profile"
 msgstr "Peržiūrėti visą profilį"
 
@@ -49965,7 +49606,6 @@ msgid "View Log"
 msgstr "Peržiūrėti žurnalą"
 
 #: frappe/flow/doctype/flow_session/flow_session.py:94
-#, fuzzy
 msgid "View Only"
 msgstr "Tik peržiūra"
 
@@ -50011,17 +49651,14 @@ msgid "View document"
 msgstr "Peržiūrėti dokumentą"
 
 #: frappe/flow/doctype/flow_session/flow_session.js:7
-#, fuzzy
 msgid "View in Flow"
 msgstr "Peržiūrėti „Flow“"
 
 #: flow/frontend/src/pages/RecordForm.vue:4
-#, fuzzy
 msgid "View only"
 msgstr "Tik peržiūra"
 
 #: frappe/desk/page/profile/profile.vue:353
-#, fuzzy
 msgid "View profile"
 msgstr "Peržiūrėti profilį"
 
@@ -50137,7 +49774,6 @@ msgstr "Lankytojo ID"
 #: frappe/core/doctype/docfield/docfield.json:116
 #: frappe/custom/doctype/custom_field/custom_field.json:141
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json:99
-#, fuzzy
 msgid "Vue Component"
 msgstr "„Vue“ komponentas"
 
@@ -50686,7 +50322,6 @@ msgid "Website Visits"
 msgstr "Apsilankymai svetainėje"
 
 #: frappe/patches/v15_0/disable_default_website_signups.py:39
-#, fuzzy
 msgid "Website signups are now disabled"
 msgstr "Registracija svetainėje šiuo metu yra išjungta"
 
@@ -50812,28 +50447,23 @@ msgid "Welcome! Please sign in to continue."
 msgstr "Sveiki! Norėdami tęsti, prisijunkite."
 
 #: flow/frontend/src/settings/FlowSettings.vue:28
-#, fuzzy
 msgid "What agents have remembered."
 msgstr "Ką prisiminė agentai."
 
 #: frappe/public/js/talk_to_us.bundle.js:61
-#, fuzzy
 msgid "What do you run your business on today?"
 msgstr "Kuo šiandien remiatės, valdydami savo verslą?"
 
 #: flow/frontend/src/settings/specs.js:512
-#, fuzzy
 msgid "What is in here, in one line."
 msgstr "Kas čia yra – vienu sakiniu."
 
 #: frappe/public/js/frappe/ui/sidebar/dock_manager.js:378
-#, fuzzy
 msgid "What it opens"
 msgstr "Ką tai atveria"
 
 #. Description of the 'Event' (Select) field in DocType 'Flow Trigger'
 #: frappe/flow/doctype/flow_trigger/flow_trigger.json:78
-#, fuzzy
 msgid "What kind of event fires this trigger."
 msgstr "Kokio pobūdžio įvykis sukelia šį mechanizmą."
 
@@ -52857,7 +52487,6 @@ msgid "`job_id` paramater is required for deduplication."
 msgstr "`job_id` parametras reikalingas deduplikacijai."
 
 #: flow/harness/ui/core/src/components/ToolStep.vue:206
-#, fuzzy
 msgid "aborted"
 msgstr "nutrauktas"
 
@@ -52874,7 +52503,6 @@ msgid "after_insert"
 msgstr "after_insert"
 
 #: flow/frontend/src/settings/specs.js:144
-#, fuzzy
 msgid "agent"
 msgstr "agentas"
 
@@ -52895,7 +52523,7 @@ msgid "and {0} more"
 msgstr "ir dar {0}"
 
 #: frappe/studio/doctype/studio_component/studio_component.py:169
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "and {0} more that you cannot access"
 msgstr "ir dar {0}, prie kurių neturite prieigos"
 
@@ -52915,9 +52543,8 @@ msgstr "didėjančia tvarka"
 
 #. Option for the 'Role' (Select) field in DocType 'Studio AI Message'
 #: frappe/studio/doctype/studio_ai_message/studio_ai_message.json:34
-#, fuzzy
 msgid "assistant"
-msgstr "padėjėjas"
+msgstr "asistentas"
 
 #: frappe/public/js/print_format_builder/components/inspector/RepeaterFieldInspector.vue:70
 #: frappe/public/js/print_format_builder/components/inspector/TableFieldInspector.vue:35
@@ -52925,9 +52552,8 @@ msgstr "padėjėjas"
 #: frappe/public/js/print_format_builder/components/inspector/field_properties.js:52
 #: frappe/public/js/print_format_builder/components/inspector/field_properties.js:114
 #: frappe/public/js/print_format_builder/components/inspector/field_properties.js:224
-#, fuzzy
 msgid "auto"
-msgstr "automobilis"
+msgstr "automatinis"
 
 #. Option for the 'Indicator Color' (Select) field in DocType 'Custom
 #. Workspace'
@@ -52949,7 +52575,7 @@ msgid "by Role"
 msgstr "pagal vaidmenį"
 
 #: flow/frontend/src/chat/setup/ConnectSetup.vue:179
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "by {0}"
 msgstr "autorius: {0}"
 
@@ -52974,7 +52600,6 @@ msgid "canceled"
 msgstr "atšauktas"
 
 #: flow/harness/ui/core/src/transcript.js:506
-#, fuzzy
 msgid "cancelled"
 msgstr "atšauktas"
 
@@ -52983,14 +52608,12 @@ msgid "cancelled this document"
 msgstr "atšaukė šį dokumentą"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:99
-#, fuzzy
 msgid "card"
 msgstr "kortelė"
 
 #: flow/harness/ui/core/src/transcript.js:506
-#, fuzzy
 msgid "change requested"
-msgstr "prašoma pakeisti"
+msgstr "prašyta pakeisti"
 
 #: frappe/desk/form/activity.py:581
 #, python-brace-format
@@ -52998,15 +52621,13 @@ msgid "changed {0}"
 msgstr "pakeista {0}"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:97
-#, fuzzy
 msgid "chart"
 msgstr "diagrama"
 
 #. Option for the 'Message Type' (Select) field in DocType 'Studio AI Message'
 #: frappe/studio/doctype/studio_ai_message/studio_ai_message.json:43
-#, fuzzy
 msgid "chat"
-msgstr "katė"
+msgstr "pokalbis"
 
 #. Option for the 'PDF Generator' (Select) field in DocType 'Print Format'
 #. Option for the 'PDF Generator' (Select) field in DocType 'Print Settings'
@@ -53017,7 +52638,6 @@ msgstr "chrome"
 
 #. Option for the 'Message Type' (Select) field in DocType 'Studio AI Message'
 #: frappe/studio/doctype/studio_ai_message/studio_ai_message.json:43
-#, fuzzy
 msgid "clarification"
 msgstr "paaiškinimas"
 
@@ -53037,7 +52657,6 @@ msgid "create"
 msgstr "sukurti"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:103
-#, fuzzy
 msgid "custom block"
 msgstr "pasirinktinis blokas"
 
@@ -53108,7 +52727,6 @@ msgid "delete"
 msgstr "ištrinti"
 
 #: flow/harness/ui/core/src/transcript.js:506
-#, fuzzy
 msgid "denied"
 msgstr "atmesta"
 
@@ -53117,17 +52735,15 @@ msgid "descending"
 msgstr "mažėjantis"
 
 #: flow/harness/ui/core/src/components/ToolStep.vue:291
-#, fuzzy
 msgid "diff"
 msgstr "diff"
 
 #: frappe/flow/tools/builtins.py:472
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "docs.frappe.io answered HTTP {0}"
 msgstr "docs.frappe.io atsakė į HTTP {0}"
 
 #: frappe/flow/tools/builtins.py:1236
-#, fuzzy
 msgid "doctype, name and fieldname are required."
 msgstr "„doctype“, „name“ ir „fieldname“ yra privalomi."
 
@@ -53142,7 +52758,6 @@ msgid "e.g. \"Support\", \"Sales\", \"Jerry Yang\""
 msgstr "pvz., „Palaikymas“, „Pardavimai“, „Asta Petrauskienė“"
 
 #: frappe/public/js/print_format_builder/components/inspector/TableFieldInspector.vue:244
-#, fuzzy
 msgid "e.g. doc.apply_discount"
 msgstr "pvz., doc.apply_discount"
 
@@ -53160,7 +52775,6 @@ msgid "e.g. replies@yourcomany.com. All replies will come to this inbox."
 msgstr "pvz., replies@yourcomany.com. Visi atsakymai bus siunčiami į šią pašto dėžutę."
 
 #: frappe/public/js/print_format_builder/components/inspector/TableFieldInspector.vue:281
-#, fuzzy
 msgid "e.g. row.qty > 0"
 msgstr "pvz., row.qty > 0"
 
@@ -53172,12 +52786,11 @@ msgid "e.g. smtp.gmail.com"
 msgstr "pvz., smtp.gmail.com"
 
 #: frappe/public/js/talk_to_us.bundle.js:54
-#, fuzzy
 msgid "e.g. what your business does, what you use today, what you want sorted before your trial ends"
 msgstr "Pvz., kuo užsiima jūsų įmonė, ką naudojate šiuo metu, ką norėtumėte sutvarkyti iki bandomojo laikotarpio pabaigos"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/naming.js:128
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "e.g. {0}"
 msgstr "pvz., {0}"
 
@@ -53186,7 +52799,7 @@ msgid "e.g.:"
 msgstr "pvz.:"
 
 #: frappe/desk/page/workspace_restore/workspace_restore.js:85
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "edited {0} by {1}"
 msgstr "redagavo {0} {1}"
 
@@ -53219,15 +52832,14 @@ msgid "empty"
 msgstr "tuščias"
 
 #: frappe/automation_engine/runner.py:324
-#, fuzzy
 msgid "event"
 msgstr "renginys"
 
 #: flow/harness/ui/core/src/components/ToolStep.vue:286
 #: flow/harness/ui/core/src/transcript.js:510
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "exit {0}"
-msgstr "Išeiti"
+msgstr "exit {0}"
 
 #. Option for the 'Permission Type' (Select) field in DocType 'Permission
 #. Inspector'
@@ -53259,7 +52871,6 @@ msgid "fieldname on the document e.g."
 msgstr "lauko pavadinimas dokumente, pvz.,"
 
 #: flow/harness/ui/core/src/components/ApprovalCard.vue:135
-#, fuzzy
 msgid "file"
 msgstr "failas"
 
@@ -53273,12 +52884,11 @@ msgid "found"
 msgstr "rastas"
 
 #: frappe/flow/utils/safe_exec.py:136
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "frappe.enqueue takes only the function and its arguments here, not {0}."
 msgstr "Čia funkcija „frappe.enqueue“ priima tik funkciją ir jos argumentus, o ne {0}."
 
 #: frappe/flow/utils/safe_exec.py:151
-#, fuzzy
 msgid "frappe.sendmail takes no sender here: mail goes out from the site's own account."
 msgstr "„frappe.sendmail“ čia nepriima siuntėjo duomenų: laiškas siunčiamas iš pačios svetainės paskyros."
 
@@ -53293,7 +52903,7 @@ msgid "frappectl is a command-line client for Frappe sites, built for people and
 msgstr "„frappectl“ – tai „Frappe“ svetainėms skirtas komandinės eilutės klientas, sukurtas žmonėms ir dirbtinio intelekto agentams."
 
 #: flow/harness/ui/core/src/components/ToolStep.vue:298
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "full output: {0}"
 msgstr "visas išvesties tekstas: {0}"
 
@@ -53375,9 +52985,8 @@ msgid "is enabled"
 msgstr "yra įjungta"
 
 #: frappe/desk/doctype/sidebar/sidebar.js:37
-#, fuzzy
 msgid "its app"
-msgstr "jos programa"
+msgstr "programa"
 
 #: frappe/templates/signup.html:15 frappe/www/login.html:16
 #: frappe/www/login.html:164 frappe/www/login.html:191
@@ -53389,7 +52998,6 @@ msgid "just now"
 msgstr "ką tik"
 
 #: flow/frontend/src/settings/specs.js:493
-#, fuzzy
 msgid "knowledge base"
 msgstr "žinių bazė"
 
@@ -53414,7 +53022,6 @@ msgid "linkedin"
 msgstr "linkedin"
 
 #: flow/frontend/src/chat/setup/SiteKeyNotice.vue:5
-#, fuzzy
 msgid "list of data processors"
 msgstr "duomenų tvarkytojų sąrašas"
 
@@ -53436,7 +53043,6 @@ msgid "m"
 msgstr "m"
 
 #: flow/frontend/src/settings/specs.js:709
-#, fuzzy
 msgid "memory"
 msgstr "atmintis"
 
@@ -53460,7 +53066,6 @@ msgid "mm/dd/yyyy"
 msgstr "mm/dd/yyyy"
 
 #: flow/frontend/src/settings/specs.js:72
-#, fuzzy
 msgid "model"
 msgstr "modelis"
 
@@ -53481,9 +53086,8 @@ msgstr "nonce"
 
 #: frappe/public/js/print_format_builder/components/inspector/SectionPropertiesPanel.vue:53
 #: frappe/public/js/print_format_builder/components/inspector/TableFieldInspector.vue:42
-#, fuzzy
 msgid "none"
-msgstr "nėra"
+msgstr "joks"
 
 #. Label of the notified (Check) field in DocType 'Reminder'
 #: frappe/automation/doctype/reminder/reminder.json:65
@@ -53495,7 +53099,6 @@ msgid "now"
 msgstr "dabar"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:102
-#, fuzzy
 msgid "number card"
 msgstr "skaičių kortelė"
 
@@ -53505,7 +53108,7 @@ msgid "of"
 msgstr "iš"
 
 #: flow/harness/ui/core/src/components/TranscriptDialog.vue:220
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "of {0}"
 msgstr "iš {0}"
 
@@ -53515,9 +53118,8 @@ msgid "old_parent"
 msgstr "old_parent"
 
 #: flow/frontend/src/chat/setup/ConnectSetup.vue:189
-#, fuzzy
 msgid "on this server"
-msgstr "šioje serveryje"
+msgstr "šiame serveryje"
 
 #. Option for the 'Doc Event' (Select) field in DocType 'Flow Trigger'
 #. Option for the 'Doc Event' (Select) field in DocType 'Webhook'
@@ -53567,7 +53169,6 @@ msgid "or"
 msgstr "arba"
 
 #: frappe/public/js/print_format_builder/components/inspector/ImageUploadControl.vue:25
-#, fuzzy
 msgid "or image URL"
 msgstr "arba paveikslėlio URL"
 
@@ -53580,7 +53181,6 @@ msgid "orange"
 msgstr "oranžinė"
 
 #: flow/harness/ui/core/src/components/ToolStep.vue:299
-#, fuzzy
 msgid "output"
 msgstr "išvestis"
 
@@ -53610,7 +53210,6 @@ msgid "processlist"
 msgstr "procesų sąrašas"
 
 #: flow/frontend/src/settings/specs.js:37
-#, fuzzy
 msgid "provider"
 msgstr "teikėjas"
 
@@ -53628,7 +53227,6 @@ msgid "queued"
 msgstr "įtraukta į eilę"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:101
-#, fuzzy
 msgid "quick list"
 msgstr "trumpas sąrašas"
 
@@ -53639,12 +53237,10 @@ msgid "read"
 msgstr "skaityti"
 
 #: frappe/flow/tools/builtins.py:1133
-#, fuzzy
 msgid "read_screen can only answer a call that waits for a result."
 msgstr "„read_screen“ gali atsakyti tik į skambutį, kuris laukia rezultato."
 
 #: frappe/flow/daemon/callback.py:223
-#, fuzzy
 msgid "records"
 msgstr "įrašai"
 
@@ -53662,7 +53258,6 @@ msgid "removed {0} row(s) from {1}"
 msgstr "iš {1} pašalinta {0} eilutė(s)"
 
 #: flow/frontend/src/chat/toolMeta.js:103
-#, fuzzy
 msgid "renamed"
 msgstr "pervadintas"
 
@@ -53707,7 +53302,7 @@ msgid "row"
 msgstr "eilutė"
 
 #: frappe/core/doctype/data_import/value_mapping.py:318
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "row {0}"
 msgstr "eilutė {0}"
 
@@ -53717,7 +53312,7 @@ msgid "rows"
 msgstr "eilutės"
 
 #: frappe/core/doctype/data_import/value_mapping.py:318
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "rows {0}"
 msgstr "eilutės {0}"
 
@@ -53734,12 +53329,11 @@ msgid "s256"
 msgstr "s256"
 
 #: flow/harness/ui/app/src/App.vue:22
-#, fuzzy
 msgid "same origin (dev proxy)"
 msgstr "tos pačios kilmės (dev proxy)"
 
 #: frappe/printing/doctype/print_format/print_format.py:611
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "saved version {0}"
 msgstr "išsaugota versija {0}"
 
@@ -53749,7 +53343,6 @@ msgid "scheduled"
 msgstr "suplanuota"
 
 #: frappe/flow/memory/memory.py:33
-#, fuzzy
 msgid "scope must be 'agent' or 'user'."
 msgstr "apimtis turi būti „agent“ arba „user“."
 
@@ -53760,7 +53353,6 @@ msgid "select"
 msgstr "pasirinkti"
 
 #: flow/harness/ui/core/src/store.js:343
-#, fuzzy
 msgid "session"
 msgstr "sesija"
 
@@ -53775,7 +53367,6 @@ msgid "set {0} to {1} in row #{2}"
 msgstr "{2} eilutėje pakeisti {0} į {1}"
 
 #: frappe/apps.py:66
-#, fuzzy
 msgid "setup_wizard_text"
 msgstr "setup_wizard_text"
 
@@ -53786,7 +53377,6 @@ msgid "share"
 msgstr "dalintis"
 
 #: flow/frontend/src/settings/specs.js:713
-#, fuzzy
 msgid "shared"
 msgstr "pasidalinta"
 
@@ -53798,7 +53388,6 @@ msgid "short"
 msgstr "trumpas"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:98
-#, fuzzy
 msgid "shortcut"
 msgstr "sutrumpinimas"
 
@@ -53819,12 +53408,10 @@ msgid "since yesterday"
 msgstr "nuo vakar"
 
 #: flow/frontend/src/settings/specs.js:258
-#, fuzzy
 msgid "skill"
 msgstr "įgūdis"
 
 #: flow/frontend/src/settings/specs.js:520
-#, fuzzy
 msgid "source"
 msgstr "šaltinis"
 
@@ -53835,9 +53422,8 @@ msgstr "pradėtas"
 
 #. Option for the 'Message Type' (Select) field in DocType 'Studio AI Message'
 #: frappe/studio/doctype/studio_ai_message/studio_ai_message.json:43
-#, fuzzy
 msgid "status"
-msgstr "būklė"
+msgstr "statusas"
 
 #. Description of the 'Group Object Class' (Data) field in DocType 'LDAP
 #. Settings'
@@ -53870,9 +53456,8 @@ msgstr "pateikė šį dokumentą"
 
 #. Description of the 'Role' (Data) field in DocType 'Flow Session Message'
 #: frappe/flow/doctype/flow_session_message/flow_session_message.json:17
-#, fuzzy
 msgid "system | user | assistant | tool"
-msgstr "sistema | vartotojas | padėjėjas | įrankis"
+msgstr "sistema | vartotojas | asistentas | įrankis"
 
 #: frappe/public/js/frappe/ui/sidebar/sidebar_manager.js:104
 #, fuzzy
