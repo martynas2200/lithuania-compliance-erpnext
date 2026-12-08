@@ -10,6 +10,7 @@ import datetime
 import hashlib
 import re
 from dataclasses import dataclass, field
+from html import unescape
 from typing import Literal
 
 import frappe
@@ -675,18 +676,22 @@ def enrich_bank_transaction(bank_transaction, plan, txn):
 
 
 def annotate_unreconciled(bank_transaction, reason):
-	"""Keep the reason on the Bank Transaction so later reconciliation work knows what is missing."""
+	"""Leave the reason in the Bank Transaction timeline so later reconciliation work knows what is missing."""
 	if not bank_transaction or not reason:
 		return
-	description = bank_transaction.description or ""
-	if reason in description:
-		return
-	description = "\n".join(filter(None, (description, reason)))
-	# Description is not editable after submit, so write it directly.
-	frappe.db.set_value(
-		"Bank Transaction", bank_transaction.name, "description", description, update_modified=False
+	reason = str(reason)
+	recorded = frappe.get_all(
+		"Comment",
+		filters={
+			"reference_doctype": "Bank Transaction",
+			"reference_name": bank_transaction.name,
+			"comment_type": "Info",
+		},
+		pluck="content",
 	)
-	bank_transaction.description = description
+	if any(unescape(frappe.utils.strip_html(content or "")) == reason for content in recorded):
+		return
+	bank_transaction.add_comment(comment_type="Info", text=reason)
 
 
 def create_payment_entry_from_plan(txn, plan, context, auto_submit):

@@ -234,6 +234,7 @@ def get_or_create_tax_summary(tax_summary, tax_code, item_code):
 			"taxable_value": 0.0,
 			"amount": 0.0,
 			"tax_percentage": classifier.rate if classifier and not classifier.is_exempt else None,
+			"skip_discrepancy_check": bool(getattr(classifier, "skip_discrepancy_check", False)),
 		}
 	return tax_summary[tax_code]
 
@@ -330,6 +331,8 @@ def get_document_totals(
 	for tax_code, summary in tax_summary.items():
 		summary["taxable_value"] = round(summary["taxable_value"], 2)
 		summary["amount"] = round(summary["amount"], 2)
+		if summary.get("skip_discrepancy_check"):
+			continue
 		# check if there is rate > 0, but amount is 0, or vice versa
 		if (
 			summary["tax_percentage"] is not None

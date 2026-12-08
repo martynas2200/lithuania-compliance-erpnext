@@ -4,7 +4,7 @@ DB-backed helpers are mocked, following the pattern of ``lithuania_compliance.ap
 """
 
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 import frappe
 
@@ -92,3 +92,43 @@ class TestBuildImportSummary(unittest.TestCase):
 		self.assertEqual(summary["errors"], ["no bank account"])
 		self.assertIn("Created 1 documents (1 submitted, 0 draft)", summary["message"])
 		self.assertIn("1 left unreconciled", summary["message"])
+
+
+class TestAnnotateUnreconciled(unittest.TestCase):
+	def setUp(self):
+		self.bank_transaction = MagicMock()
+		self.bank_transaction.name = "BT-1"
+
+	@patch("frappe.get_all", return_value=[])
+	def test_records_reason_as_info_comment(self, get_all):
+		bank_importer.annotate_unreconciled(self.bank_transaction, "no supplier <LT1> & Co")
+
+		self.bank_transaction.add_comment.assert_called_once_with(
+			comment_type="Info", text="no supplier <LT1> & Co"
+		)
+		self.assertEqual(
+			get_all.call_args.kwargs["filters"],
+			{
+				"reference_doctype": "Bank Transaction",
+				"reference_name": "BT-1",
+				"comment_type": "Info",
+			},
+		)
+
+	@patch("frappe.get_all", return_value=["no supplier &amp; Co"])
+	def test_skips_reason_that_is_already_recorded(self, _get_all):
+		bank_importer.annotate_unreconciled(self.bank_transaction, "no supplier & Co")
+
+		self.bank_transaction.add_comment.assert_not_called()
+
+	@patch("frappe.get_all", return_value=["another reason"])
+	def test_records_different_reason_on_same_transaction(self, _get_all):
+		bank_importer.annotate_unreconciled(self.bank_transaction, "no supplier")
+
+		self.bank_transaction.add_comment.assert_called_once_with(comment_type="Info", text="no supplier")
+
+	@patch("frappe.get_all", return_value=[])
+	def test_ignores_missing_reason(self, _get_all):
+		bank_importer.annotate_unreconciled(self.bank_transaction, "")
+
+		self.bank_transaction.add_comment.assert_not_called()

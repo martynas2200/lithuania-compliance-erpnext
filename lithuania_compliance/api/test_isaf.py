@@ -15,9 +15,13 @@ from lithuania_compliance.api.isaf import get_document_totals
 PURCHASE_VAT_ACCOUNT = "Gautinas pridėtinės vertės mokestis"
 
 
-def vat_doc(rate=None, is_exempt=False):
+def vat_doc(rate=None, is_exempt=False, skip_discrepancy_check=False):
 	"""Build a minimal stand-in for a VAT Classificator doc."""
-	return SimpleNamespace(rate=rate, is_exempt=is_exempt)
+	return SimpleNamespace(
+		rate=rate,
+		is_exempt=is_exempt,
+		skip_discrepancy_check=skip_discrepancy_check,
+	)
 
 
 _INVOICE_ITEMS = [
@@ -410,6 +414,62 @@ class TestGetDocumentTotalsDiscrepancies(unittest.TestCase):
 				item_wise_tax_details=[],
 				vat_account=PURCHASE_VAT_ACCOUNT,
 			)
+
+	def test_skips_zero_amount_check_when_classificator_opts_out(self):
+		"""A classificator flagged to skip does not raise when rate > 0 but amount is 0."""
+		patchers = _patch_helpers(
+			classificators={
+				"PVM21": vat_doc(rate=21, skip_discrepancy_check=True),
+				"PVM100": vat_doc(rate=None, is_exempt=True),
+			}
+		)
+		for p in patchers:
+			p.start()
+		self.addCleanup(lambda: [p.stop() for p in patchers])
+
+		items = [{"name": "row1", "item_code": "P1969", "base_amount": 82.00, "vat_classificator": "PVM21"}]
+		taxes = [
+			{"name": "t1", "charge_type": "Actual", "vat_classificator": "PVM21", "tax_amount": 0.0},
+		]
+
+		result = get_document_totals(
+			items=items,
+			taxes=taxes,
+			rounding=0.0,
+			item_wise_tax_details=[],
+			vat_account=PURCHASE_VAT_ACCOUNT,
+		)
+		by_code = {line["tax_code"]: line for line in result}
+		self.assertEqual(by_code["PVM21"]["taxable_value"], 82.00)
+		self.assertEqual(by_code["PVM21"]["amount"], 0.0)
+		self.assertEqual(by_code["PVM21"]["tax_percentage"], 21)
+
+	def test_skips_rate_mismatch_check_when_classificator_opts_out(self):
+		"""A classificator flagged to skip does not raise on a rate mismatch."""
+		patchers = _patch_helpers(
+			classificators={
+				"PVM21": vat_doc(rate=21, skip_discrepancy_check=True),
+				"PVM100": vat_doc(rate=None, is_exempt=True),
+			}
+		)
+		for p in patchers:
+			p.start()
+		self.addCleanup(lambda: [p.stop() for p in patchers])
+
+		items = [{"name": "row1", "item_code": "P1969", "base_amount": 82.00, "vat_classificator": "PVM21"}]
+		taxes = [
+			{"name": "t1", "charge_type": "Actual", "vat_classificator": "PVM21", "tax_amount": 0.0},
+		]
+
+		result = get_document_totals(
+			items=items,
+			taxes=taxes,
+			rounding=0.0,
+			item_wise_tax_details=[],
+			vat_account=PURCHASE_VAT_ACCOUNT,
+		)
+		by_code = {line["tax_code"]: line for line in result}
+		self.assertEqual(by_code["PVM21"]["amount"], 0.0)
 
 
 if __name__ == "__main__":

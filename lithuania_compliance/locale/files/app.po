@@ -1,24 +1,32 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Frappe HR VERSION\n"
-"Report-Msgid-Bugs-To: contact@frappe.io\n"
-"POT-Creation-Date: 2026-10-31 18:14+0018\n"
-"PO-Revision-Date: 2026-10-31 20:49+0100\n"
+"Project-Id-Version: Lithuania Compliance for ERPNext VERSION\n"
+"Report-Msgid-Bugs-To: pagalba@ekranas.info\n"
+"POT-Creation-Date: 2026-12-05 22:26+0018\n"
+"PO-Revision-Date: 2026-12-08 05:44+0100\n"
 "Last-Translator: Martynas Miliauskas <martin@ekranas.info>\n"
-"Language: lt\n"
 "Language-Team: contact@frappe.io\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: lt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.16.0\n"
+"X-Generator: Poedit 3.10\n"
+"X-Poedit-Basepath: ../../../../lithuania_compliance\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: .\n"
+
 
 #. Description of a DocType
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.json:5
 msgid "A DocType for exporting ISAF (International Standard Audit File) data."
-msgstr "DocType, skirtas eksportuoti i.SAF (Tarptautinio standartizuoto audito failo) duomenis."
+msgstr ""
+"DocType, skirtas eksportuoti i.SAF (Tarptautinio standartizuoto audito "
+"failo) duomenis."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:243
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:277
 msgid "Action"
 msgstr "Veiksmas"
 
@@ -26,7 +34,7 @@ msgstr "Veiksmas"
 msgid "Actions"
 msgstr "Veiksmai"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:459
+#: lithuania_compliance/public/js/ItemPricesModal.vue:434
 msgid "Add New Item Price"
 msgstr "Pridėti naują prekės kainą"
 
@@ -34,14 +42,20 @@ msgstr "Pridėti naują prekės kainą"
 msgid "Add Price"
 msgstr "Pridėti kainą"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:240
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:274
 #: lithuania_compliance/public/js/isaf_utils.js:38
 msgid "Amount"
 msgstr "Suma"
 
 #: lithuania_compliance/public/js/isaf_utils.js:22
-msgid "Amount: first uses Purchase/Sales tax rows; if empty, checks the item's default classificator; if still empty, uses the default classificator from Settings menu."
-msgstr "Suma: pirmiausia naudojamos pirkimo / pardavimo mokesčių eilutės; jei tuščia, tikrina prekės numatytąjį klasifikatorių; jei vis dar tuščia, naudoja numatytąjį klasifikatorių iš Nustatymų meniu."
+msgid ""
+"Amount: first uses Purchase/Sales tax rows; if empty, checks the item's "
+"default classificator; if still empty, uses the default classificator from "
+"Settings menu."
+msgstr ""
+"Suma: pirmiausia naudojamos pirkimo / pardavimo mokesčių eilutės; jei "
+"tuščia, tikrina prekės numatytąjį klasifikatorių; jei vis dar tuščia, "
+"naudoja numatytąjį klasifikatorių iš Nustatymų meniu."
 
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:78
 msgid "An error occurred while generating the XML file."
@@ -56,7 +70,7 @@ msgstr "Taikyti"
 msgid "April"
 msgstr "Balandis"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:387
+#: lithuania_compliance/public/js/ItemPricesModal.vue:362
 msgid "Are you sure you want to delete this record?"
 msgstr "Ar tikrai norite ištrinti šį įrašą?"
 
@@ -81,11 +95,14 @@ msgstr "Automatiškai pateikti mokėjimo įrašus"
 msgid "Auto-create Parties from IBAN"
 msgstr "Automatiškai sukurti šalis pagal IBAN"
 
+
 #. Label of the bank_fee_cost_center (Link) field in DocType 'Lithuania
 #. Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:172
 msgid "Bank Fee Cost Center"
-msgstr "Numatytasis kaštų centras, taikomas banko mokesčio (CHRG) mokėjimo įrašams, sukuriamiems CAMT banko išrašų importų metu."
+msgstr ""
+"Numatytasis kaštų centras, taikomas banko mokesčio (CHRG) mokėjimo įrašams, "
+"sukuriamiems CAMT banko išrašų importų metu."
 
 #. Label of the bank_fee_expense_account (Link) field in DocType 'Lithuania
 #. Compliance Settings'
@@ -106,29 +123,26 @@ msgstr "Banko importas"
 msgid "Bank Importer"
 msgstr "Banko išrašų importuotojas"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:187
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:204
 msgid "Bank account not found for IBAN in CAMT file"
 msgstr "Banko sąskaita nerasta pagal IBAN CAMT faile"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:312
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:346
 msgid "Bank charges will be split into a separate entry"
 msgstr "Banko mokesčiai bus padalinti į atskirą įrašą"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1005
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1075
 msgid "Bank fee (charges)"
 msgstr "Banko mokestis (mokesčiai)"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:999
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1069
 msgid "Bank receipt"
 msgstr "Banko kvitas"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:220
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:254
 msgid "Bank: {0}"
 msgstr "Bankas: {0}"
 
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.py:499
-#: lithuania_compliance/public/js/ItemPricesModal.vue:48
-msgid "Barcode"
 msgstr "Brūkšninis kodas"
 
 #. Label of the bill_no (Data) field in DocType 'Sales Invoice'
@@ -168,8 +182,12 @@ msgstr "Apskaičiuoti antkainį"
 msgid "Cancel"
 msgstr "Atšaukti"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:771
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:785
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:567
+msgid "Cannot book outgoing payment {0} of {1}: no supplier or employee matches {2}. Create the supplier, map the payment reference to an account, or enable auto-creating parties from IBAN in Lithuania Compliance Settings."
+msgstr "Negalima užregistruoti išeinančio mokėjimo {0} iš {1}: nėra tiekėjo ar darbuotojo, atitinkančio {2}. Sukurkite tiekėją, susiekite mokėjimo nuorodą su sąskaita arba įjunkite automatinį šalių kūrimą pagal IBAN numerį Lietuvos atitikties nustatymuose."
+
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:826
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:840
 msgid "Cash Deposit"
 msgstr "Grynųjų pinigų įnešimas"
 
@@ -185,21 +203,21 @@ msgstr "Grynųjų pinigų įnešimo sąskaita"
 msgid "Cash Deposit Employee"
 msgstr "Grynųjų pinigų įnešimo darbuotojas"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:141
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:158
 msgid "Cash deposit"
 msgstr "Grynųjų pinigų įnešimas"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:999
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1069
 msgid "Cash deposit into bank account"
 msgstr "Grynųjų pinigų įnešimas į banko sąskaitą"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1007
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1077
 msgid "Cash deposit transfer"
 msgstr "Grynųjų pinigų įnešimo pervedimas"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:843
-msgid "Checked {0} bank transactions. Created {1} payment entries ({2} submitted, {3} draft)"
-msgstr "Patikrinta {0} banko operacijų. Sukurta {1} mokėjimo įrašų ({2} pateikta, {3} juodraštis)"
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:911
+msgid "Checked {0} bank transactions. Created {1} documents ({2} submitted, {3} draft), {4} left unreconciled"
+msgstr "Patikrinta {0} banko operacijų. Sukurta {1} dokumentų ({2} pateikta, {3} juodraščių), {4} liko nesuderintų"
 
 #. Description of the 'Register Type' (Select) field in DocType 'i-SAF
 #. Generation'
@@ -208,7 +226,7 @@ msgid "Choose the type of i.SAF invoice register you want to generate."
 msgstr "Pasirinkite i.SAF PVM sąskaitų registrą, kurį norite generuoti."
 
 #. Label of the code (Data) field in DocType 'VAT Classificator'
-#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:26
+#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:27
 msgid "Code"
 msgstr "Kodas"
 
@@ -220,40 +238,36 @@ msgstr "Sutraukti/Paslėpti"
 #. Label of the company (Link) field in DocType 'i-SAF Generation'
 #: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.json:21
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.json:15
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.js:7
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.py:606
-msgid "Company"
-msgstr "Įmonė"
 
-#: lithuania_compliance/api/isaf.py:614
-msgid "Company {0} does not have a Business Code set. Please set it in the Company record before exporting to i.SAF."
-msgstr "Įmonė {0} neturi nustatyto įmonės kodo. Prieš eksportuodami į i.SAF nustatykite jį įmonės įraše."
+#: lithuania_compliance/api/isaf.py:617
+msgid ""
+"Company {0} does not have a Business Code set. Please set it in the Company "
+"record before exporting to i.SAF."
+msgstr ""
+"Įmonė {0} neturi nustatyto įmonės kodo. Prieš eksportuodami į i.SAF "
+"nustatykite jį įmonės įraše."
 
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:71
 msgid "Compiled Successfully"
 msgstr "Sėkmingai parengta"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:537
-msgid "Could not determine a party or destination account for outgoing transaction {0}"
-msgstr "Nepavyko nustatyti partnerio ar paskirties sąskaitos išeinančiai operacijai {0}"
-
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:180
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:214
 msgid "Could not load attached file."
 msgstr "Nepavyko įkelti pridėto failo."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:197
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:231
 msgid "Could not read file."
 msgstr "Nepavyko perskaityti failo."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:158
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:192
 msgid "Could not read import file."
 msgstr "Nepavyko perskaityti importo failo."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:121
-msgid "Created Payment Entries"
-msgstr "Sukurti mokėjimo įrašai"
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:122
+msgid "Created Documents"
+msgstr "Sukurti dokumentai"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:238
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:272
 msgid "Date"
 msgstr "Data"
 
@@ -290,7 +304,8 @@ msgstr "Numatytasis PVM klasifikatorius"
 #. DocType 'Lithuania Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:141
 msgid "Default account used for employee payables in bank import."
-msgstr "Numatyta sąskaita, naudojama darbuotojų mokėtinos sumoms banko importo metu."
+msgstr ""
+"Numatyta sąskaita, naudojama darbuotojų mokėtinos sumoms banko importo metu."
 
 #. Description of the 'Default Receivable Account' (Link) field in DocType
 #. 'Lithuania Compliance Settings'
@@ -301,8 +316,12 @@ msgstr "Numatyta sąskaita, naudojama gautinoms sumoms banko importo metu."
 #. Description of the 'Bank Fee Cost Center' (Link) field in DocType 'Lithuania
 #. Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:169
-msgid "Default cost center applied to bank fee (CHRG) payment entries created during CAMT bank statement imports."
-msgstr "Numatytasis kaštų centras, taikomas banko mokesčio (CHRG) mokėjimo įrašams, sukuriamiems CAMT banko išrašų importų metu."
+msgid ""
+"Default cost center applied to bank fee (CHRG) payment entries created "
+"during CAMT bank statement imports."
+msgstr ""
+"Numatytasis kaštų centras, taikomas banko mokesčio (CHRG) mokėjimo įrašams, "
+"sukuriamiems CAMT banko išrašų importų metu."
 
 #. Description of the 'Default Customer' (Link) field in DocType 'Lithuania
 #. Compliance Settings'
@@ -313,21 +332,34 @@ msgstr "Numatytasis klientas, naudojamas gautinoms sumoms banko importo metu."
 #. Description of the 'Purchase VAT Account' (Link) field in DocType 'Lithuania
 #. Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:71
-msgid "Default input VAT account used on automatically calculated (On Net Total) tax rows of Purchase Invoices. Used to recognize the single automatic VAT account when preparing i.SAF reports."
-msgstr "Numatytoji gautino PVM sąskaita, naudojama automatiškai skaičiuojamose (pagal neto bendrą sumą) mokesčių eilutėse Pirkimo Sąskaitų metu. Naudojama atpažinti vieną automatinę PVM sąskaitą, kai ruošiama i.SAF ataskaita."
+msgid ""
+"Default input VAT account used on automatically calculated (On Net Total) "
+"tax rows of Purchase Invoices. Used to recognize the single automatic VAT "
+"account when preparing i.SAF reports."
+msgstr ""
+"Numatytoji gautino PVM sąskaita, naudojama automatiškai skaičiuojamose "
+"(pagal neto bendrą sumą) mokesčių eilutėse Pirkimo Sąskaitų metu. Naudojama "
+"atpažinti vieną automatinę PVM sąskaitą, kai ruošiama i.SAF ataskaita."
 
 #. Description of the 'Sales VAT Account' (Link) field in DocType 'Lithuania
 #. Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:60
-msgid "Default output VAT account used on automatically calculated (On Net Total) tax rows of Sales Invoices. Used to recognize the single automatic VAT account when preparing i.SAF reports."
-msgstr "Numatytoji išrašomo PVM sąskaita, naudojama automatiškai skaičiuojamose (pagal neto bendrą sumą) mokesčių eilutėse Pardavimo Sąskaitų metu. Naudojama atpažinti vieną automatinę PVM sąskaitą, kai ruošiama i.SAF ataskaita."
+msgid ""
+"Default output VAT account used on automatically calculated (On Net Total) "
+"tax rows of Sales Invoices. Used to recognize the single automatic VAT "
+"account when preparing i.SAF reports."
+msgstr ""
+"Numatytoji išrašomo PVM sąskaita, naudojama automatiškai skaičiuojamose "
+"(pagal neto bendrą sumą) mokesčių eilutėse Pardavimo Sąskaitų metu. "
+"Naudojama atpažinti vieną automatinę PVM sąskaitą, kai ruošiama i.SAF "
+"ataskaita."
 
 #: lithuania_compliance/public/js/ItemPricesModal.vue:158
 msgid "Delete"
 msgstr "Ištrinti"
 
 #. Label of the description (Small Text) field in DocType 'VAT Classificator'
-#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:48
+#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:57
 msgid "Description"
 msgstr "Aprašymas"
 
@@ -335,13 +367,53 @@ msgstr "Aprašymas"
 msgid "Difference"
 msgstr "Skirtumas"
 
-#: lithuania_compliance/api/isaf.py:340
-msgid "Discrepancy found for tax code {0}: tax percentage is {1} but tax amount is 0. Please check your invoice items and taxes.<br><br>Tip: This usually means the VAT for this tax code is unknown. Common causes:<br>• The VAT tax row uses the <b>Actual</b> charge type but has no <b>VAT Classificator</b> set — each <b>Actual</b> tax row must have a VAT Classificator assigned.<br>• The tax rate on the item or its Item Tax Template does not match the VAT Classificator rate, so the computed amount is 0.<br>If you want VAT to be calculated automatically, switch the tax row to <b>On Net Total</b> so it is computed from the Item Taxes and the Sales/Purchase Taxes and Charges Template."
-msgstr "Rastas mokesčių kodo {0} neatitikimas: mokesčio procentas yra {1}, bet mokesčio suma yra 0. Patikrinkite sąskaitos faktūros elementus ir mokesčius.<br><br>Patarimas: paprastai tai reiškia, kad šio mokesčio kodo PVM nežinomas. Dažniausios priežastys:<br>• PVM mokesčių eilutėje naudojamas <b>faktinis</b> apmokestinimo tipas, tačiau joje nenustatytas <b>PVM klasifikatorius</b> – kiekvienai <b>Faktinis</b> mokesčių eilutei turi būti priskirtas PVM klasifikatorius.<br>• Prekės arba jos prekės mokesčio šablono mokesčio tarifas neatitinka jūsų nurodytos PVM klasės, taigi, yra PVM klasė.br>. Jei norite, kad PVM būtų skaičiuojamas automatiškai, perjunkite mokesčių eilutę į <b>Nuo grynosios sumos</b>, kad ji būtų apskaičiuojama pagal prekių mokesčius ir pardavimo / pirkimo mokesčių ir rinkliavų šabloną."
+#: lithuania_compliance/api/isaf.py:343
+msgid ""
+"Discrepancy found for tax code {0}: tax percentage is {1} but tax amount is "
+"0. Please check your invoice items and taxes.<br><br>Tip: This usually means "
+"the VAT for this tax code is unknown. Common causes:<br>• The VAT tax row "
+"uses the <b>Actual</b> charge type but has no <b>VAT Classificator</b> set — "
+"each <b>Actual</b> tax row must have a VAT Classificator assigned.<br>• The "
+"tax rate on the item or its Item Tax Template does not match the VAT "
+"Classificator rate, so the computed amount is 0.<br>If you want VAT to be "
+"calculated automatically, switch the tax row to <b>On Net Total</b> so it is "
+"computed from the Item Taxes and the Sales/Purchase Taxes and Charges "
+"Template."
+msgstr ""
+"Rastas mokesčių kodo {0} neatitikimas: mokesčio procentas yra {1}, bet "
+"mokesčio suma yra 0. Patikrinkite sąskaitos faktūros elementus ir mokesčius."
+"<br><br>Patarimas: paprastai tai reiškia, kad šio mokesčio kodo PVM "
+"nežinomas. Dažniausios priežastys:<br>• PVM mokesčių eilutėje naudojamas "
+"<b>faktinis</b> apmokestinimo tipas, tačiau joje nenustatytas <b>PVM "
+"klasifikatorius</b> – kiekvienai <b>Faktinis</b> mokesčių eilutei turi būti "
+"priskirtas PVM klasifikatorius.<br>• Prekės arba jos prekės mokesčio šablono "
+"mokesčio tarifas neatitinka jūsų nurodytos PVM klasės, taigi, yra PVM "
+"klasė.br>. Jei norite, kad PVM būtų skaičiuojamas automatiškai, perjunkite "
+"mokesčių eilutę į <b>Nuo grynosios sumos</b>, kad ji būtų apskaičiuojama "
+"pagal prekių mokesčius ir pardavimo / pirkimo mokesčių ir rinkliavų šabloną."
 
-#: lithuania_compliance/api/isaf.py:350
-msgid "Discrepancy found for tax code {0}: the VAT Classificator rate is {1}%, but the VAT on this invoice works out to {2}%. This usually means the tax rows were entered manually with the <b>Actual</b> charge type and don't match the VAT Classificator rate.<br><br>Tip: Switch the tax row(s) to <b>On Net Total</b> so the VAT is computed automatically from the Item Taxes and the Sales/Purchase Taxes and Charges Template."
-msgstr "Rastas mokesčių kodo {0} neatitikimas: PVM klasifikatoriaus tarifas yra {1}%, bet šios sąskaitos faktūros PVM yra {2}%. Tai paprastai reiškia, kad mokesčių eilutės buvo įvestos rankiniu būdu naudojant <b>Faktinį</b> apmokestinimo tipą ir neatsitinka PVM klasifikatoriaus tarifo.<br><br>Patarimas: Perjunkite mokesčių eilutes į <b>Nuo grynosios sumos</b>, kad PVM būtų skaičiuojamas automatiškai iš prekių mokesčių ir pardavimo / pirkimo mokesčių ir rinkliavų šablono."
+#: lithuania_compliance/api/isaf.py:353
+msgid ""
+"Discrepancy found for tax code {0}: the VAT Classificator rate is {1}%, but "
+"the VAT on this invoice works out to {2}%. This usually means the tax rows "
+"were entered manually with the <b>Actual</b> charge type and don't match the "
+"VAT Classificator rate.<br><br>Tip: Switch the tax row(s) to <b>On Net "
+"Total</b> so the VAT is computed automatically from the Item Taxes and the "
+"Sales/Purchase Taxes and Charges Template."
+msgstr ""
+"Rastas mokesčių kodo {0} neatitikimas: PVM klasifikatoriaus tarifas yra "
+"{1}%, bet šios sąskaitos faktūros PVM yra {2}%. Tai paprastai reiškia, kad "
+"mokesčių eilutės buvo įvestos rankiniu būdu naudojant <b>Faktinį</b> "
+"apmokestinimo tipą ir neatsitinka PVM klasifikatoriaus tarifo."
+"<br><br>Patarimas: Perjunkite mokesčių eilutes į <b>Nuo grynosios sumos</b>, "
+"kad PVM būtų skaičiuojamas automatiškai iš prekių mokesčių ir pardavimo / "
+"pirkimo mokesčių ir rinkliavų šablono."
+
+#. Description of the 'Skip VAT Sum Discrepancy Check' (Check) field in DocType
+#. 'VAT Classificator'
+#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:51
+msgid "Do not raise a validation error when the invoice VAT amount is 0 or does not match the rate above. Use this for reverse-charge / self-accounted VAT classifications (for example PVM20 or PVM21) where the supplier invoice carries no VAT but the classification rate is non-zero."
+msgstr "Nerodyti patikrinimo klaidos, jei sąskaitos faktūros PVM suma yra 0 arba neatitinka aukščiau nurodyto tarifo. Galite naudoti tai atvirkštinio apmokestinimo / savarankiškai apskaitomo PVM klasifikacijoms (pavyzdžiui, PVM20 arba PVM21), kai tiekėjo sąskaitoje faktūroje PVM nenurodytas, tačiau klasifikacijos tarifas nėra lygus nuliui."
 
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:64
 msgid "Download"
@@ -353,11 +425,12 @@ msgstr "Atsisiųsti"
 msgid "EMV Account"
 msgstr "EMV kor. sąskaita"
 
+
 #: lithuania_compliance/public/js/ItemPricesModal.vue:148
 msgid "Edit"
 msgstr "Redaguoti"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:557
+#: lithuania_compliance/public/js/ItemPricesModal.vue:532
 msgid "Edit Item Price"
 msgstr "Redaguoti prekės kainą"
 
@@ -378,18 +451,22 @@ msgstr "Darbuotojo mokėtinos sąskaitos susiejimas"
 #. Description of the 'Cash Deposit Employee' (Link) field in DocType
 #. 'Lithuania Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:120
-msgid "Employee set as party on Journal Entries created for CDPT (cash deposit) CAMT statement lines."
-msgstr "Darbuotojas nustatytas kaip partneris žurnalo įrašuose pagal CDPT (grynųjų pinigų įnešimas) CAMT išrašų eilutėse."
+msgid ""
+"Employee set as party on Journal Entries created for CDPT (cash deposit) "
+"CAMT statement lines."
+msgstr ""
+"Darbuotojas nustatytas kaip partneris žurnalo įrašuose pagal CDPT (grynųjų "
+"pinigų įnešimas) CAMT išrašų eilutėse."
 
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:79
 msgid "Error generating i.SAF XML file."
 msgstr "Kuriant i.SAF XML failą įvyko klaida."
 
-#: lithuania_compliance/public/js/purchase_invoice.js:213
+#: lithuania_compliance/public/js/purchase_invoice.js:175
 msgid "Error loading modal."
 msgstr "Klaida įkeliant modalą."
 
-#: lithuania_compliance/api/isaf.py:488
+#: lithuania_compliance/api/isaf.py:491
 msgid "Error processing {0} {1}: {2}"
 msgstr "Klaida apdorojant {0} {1}: {2}"
 
@@ -401,7 +478,7 @@ msgid "Exclude from i.SAF"
 msgstr "Neįtraukti į i.SAF"
 
 #. Label of the is_exempt (Check) field in DocType 'VAT Classificator'
-#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:35
+#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:36
 msgid "Exempt from VAT"
 msgstr "Atleistas nuo PVM"
 
@@ -410,7 +487,7 @@ msgstr "Atleistas nuo PVM"
 msgid "February"
 msgstr "Vasaris"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:307
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:341
 msgid "Fee"
 msgstr "Mokestis"
 
@@ -422,9 +499,10 @@ msgstr "Failas"
 msgid "Found {0} &lt;ntry&gt; entries in the file."
 msgstr "Rasta {0} &lt;ntry&gt; įrašų faile."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:217
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:251
 msgid "Found {0} transaction(s)"
 msgstr "Rasta {0} operacija(-os)"
+
 
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:19
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:20
@@ -446,7 +524,7 @@ msgstr "Sukurta"
 msgid "Generating"
 msgstr "Generuojama"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:275
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:309
 msgid "Has invoice references"
 msgstr "Turi sąskaitos faktūros nuorodas"
 
@@ -454,31 +532,35 @@ msgstr "Turi sąskaitos faktūros nuorodas"
 msgid "How values are determined"
 msgstr "Kaip nustatomos vertės"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:208
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:225
 msgid "IBAN not found in CAMT file"
 msgstr "IBAN nerastas CAMT faile"
 
 #. Description of the 'Use Bill No. as Document Title' (Check) field in DocType
 #. 'Lithuania Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:84
-msgid "If checked, the Purchase Invoice document name will be set to the Bill No."
-msgstr "Jei pažymėta, pirkimo sąskaitos faktūros dokumento pavadinimas bus nustatytas į Sąskaitos Nr."
+msgid ""
+"If checked, the Purchase Invoice document name will be set to the Bill No."
+msgstr ""
+"Jei pažymėta, pirkimo sąskaitos faktūros dokumento pavadinimas bus "
+"nustatytas į Sąskaitos Nr."
 
 #. Description of the 'Auto-create Parties from IBAN' (Check) field in DocType
 #. 'Lithuania Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:177
-msgid "If enabled, new Customers/Suppliers and Bank Accounts will be created automatically when importing CAMT statements based on IBAN and party name."
-msgstr "Jei įjungta, nauji klientai/tiekėjai ir banko sąskaitos bus automatiškai sukurti importuojant CAMT išrašus pagal IBAN ir šalies pavadinimą."
+msgid ""
+"If enabled, new Customers/Suppliers and Bank Accounts will be created "
+"automatically when importing CAMT statements based on IBAN and party name."
+msgstr ""
+"Jei įjungta, nauji klientai/tiekėjai ir banko sąskaitos bus automatiškai "
+"sukurti importuojant CAMT išrašus pagal IBAN ir šalies pavadinimą."
 
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.js:124
-msgid "Ignore Closing Balance"
-msgstr "Ignoruoti galutinį likutį"
 
 #: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:87
 msgid "Import"
 msgstr "Importuoti"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:135
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:169
 msgid "Import Errors"
 msgstr "Importo klaidos"
 
@@ -487,7 +569,7 @@ msgstr "Importo klaidos"
 msgid "Import bank transactions from a file"
 msgstr "Importuoti banko operacijas iš failo"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:115
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:128
 msgid "Import failed: {0}"
 msgstr "Importavimas nepavyko: {0}"
 
@@ -495,8 +577,7 @@ msgstr "Importavimas nepavyko: {0}"
 msgid "Importing bank statement..."
 msgstr "Importuojamas banko išrašas..."
 
-
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:136
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:153
 msgid "Incoming"
 msgstr "Įeinantis"
 
@@ -508,15 +589,15 @@ msgstr "Nurodo, kad prekė turi kelias kainas"
 msgid "Info"
 msgstr "Informacija"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:140
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:157
 msgid "Internal transfer"
 msgstr "Vidinis pervedimas"
 
-#: lithuania_compliance/api/isaf.py:582
+#: lithuania_compliance/api/isaf.py:585
 msgid "Invalid export type. Must be 'issued', 'received' or 'both'."
 msgstr "Netinkamas eksporto tipas. Turi būti „išduota“, „gauta“ arba „abu“."
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:454
+#: lithuania_compliance/public/js/ItemPricesModal.vue:429
 msgid "Invalid item data."
 msgstr "Neteisingi prekės duomenys."
 
@@ -565,9 +646,6 @@ msgstr "Išrašyta VK: Santraukos kreditinė PVM sąskaita"
 msgid "Issued VS: Summary VAT invoice"
 msgstr "Išrašyta VS: Santraukos PVM sąskaita"
 
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.py:490
-#: lithuania_compliance/public/js/purchase_invoice.js:116
-msgid "Item"
 msgstr "Prekė"
 
 #. Label of the item_code (Link) field in DocType 'Item Price Ignore List'
@@ -576,16 +654,9 @@ msgstr "Prekė"
 msgid "Item Code"
 msgstr "Prekės kodas"
 
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.js:31
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.py:505
-msgid "Item Group"
-msgstr "Prekių grupė"
 
 #. Label of the item_name (Data) field in DocType 'Item Price Ignore List'
 #: lithuania_compliance/lithuania_compliance/doctype/item_price_ignore_list/item_price_ignore_list.json:30
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.py:497
-#: lithuania_compliance/public/js/ItemPricesModal.vue:462
-#: lithuania_compliance/public/js/ItemPricesModal.vue:560
 msgid "Item Name"
 msgstr "Prekės pavadinimas"
 
@@ -602,9 +673,6 @@ msgstr "Prekių kainų ignoravimo sąrašas"
 msgid "Item Prices"
 msgstr "Prekių kainos"
 
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.js:38
-msgid "Items"
-msgstr "Prekės"
 
 #. Label of the ignored_item_price_items (Table) field in DocType 'Lithuania
 #. Compliance Settings'
@@ -615,8 +683,13 @@ msgstr "Prekės, išskirtos iš tvarkomų prekių kainų modulio lango"
 #. Description of the 'Items Excluded from Manage Item Prices modal' (Table)
 #. field in DocType 'Lithuania Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:95
-msgid "Items listed here are hidden from the Item Prices dialog on Purchase Invoices. Use this for items like packaging, shipping, deposits, etc."
-msgstr "Prekės, išvardytos čia, yra paslėptos iš "Tvarkyti prekių kainas" dialogo pirkimo sąskaitose. Naudokite prekėms, tokioms kaip depozitai, siuntimas ir pan."
+msgid ""
+"Items listed here are hidden from the Item Prices dialog on Purchase "
+"Invoices. Use this for items like packaging, shipping, deposits, etc."
+msgstr ""
+"Prekės, išvardytos čia, yra paslėptos iš \"Tvarkyti prekių kainas\" dialogo "
+"pirkimo sąskaitose. Naudokite prekėms, tokioms kaip depozitai, siuntimas ir "
+"pan."
 
 #. Option for the 'Month' (Select) field in DocType 'i-SAF Generation'
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.json:47
@@ -633,9 +706,9 @@ msgstr "Liepa"
 msgid "June"
 msgstr "Birželis"
 
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.py:619
-msgid "Latest Age"
-msgstr "Naujausias amžius"
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:145
+msgid "Left unreconciled - needs attention"
+msgstr "Nesuderinta – reikia dėmesio"
 
 #. Title of a Sidebar
 #: lithuania_compliance/lithuania_compliance/sidebar/lithuania_compliance/lithuania_compliance.json:78
@@ -651,7 +724,7 @@ msgstr "Lietuvos atitikties nustatymai"
 msgid "Loading..."
 msgstr "Kraunama..."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:139
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:156
 msgid "Make payment"
 msgstr "Atlikti mokėjimą"
 
@@ -662,8 +735,12 @@ msgstr "Tvarkyti prekių kainas"
 #. Description of the 'Structured Reference Account Mapping' (Table) field in
 #. DocType 'Lithuania Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:183
-msgid "Map structured payment references (CdtrRefInf/Ref) to Accounts for CAMT bank import."
-msgstr "Struktūrizuotų mokėjimo nuorodų (CdtrRefInf/Ref) susiejimas su sąskaitomis CAMT banko importui."
+msgid ""
+"Map structured payment references (CdtrRefInf/Ref) to Accounts for CAMT bank "
+"import."
+msgstr ""
+"Struktūrizuotų mokėjimo nuorodų (CdtrRefInf/Ref) susiejimas su sąskaitomis "
+"CAMT banko importui."
 
 #. Option for the 'Month' (Select) field in DocType 'i-SAF Generation'
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.json:47
@@ -674,7 +751,7 @@ msgstr "Kovas"
 msgid "Markup"
 msgstr "Antkainis"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:244
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:278
 msgid "Match"
 msgstr "Sujungti"
 
@@ -688,18 +765,22 @@ msgstr "Gegužė"
 #. Description of the 'VAT Classificator' (Link) field in DocType 'Sales Taxes
 #. and Charges'
 #: lithuania_compliance/fixtures/custom_field.json:410
-msgid "Might be used for i.SAF reports. The rate is taken from <strong>VAT Classificator</strong>, ignoring the 'Tax Rate' defined here."
-msgstr "Gali būti naudojama i.SAF ataskaitoms. Tarifas paimamas iš <strong>PVM klasifikatoriaus</strong>, ignoruojant čia apibrėžtą „Mokesčių tarifas“."
+msgid ""
+"Might be used for i.SAF reports. The rate is taken from <strong>VAT "
+"Classificator</strong>, ignoring the 'Tax Rate' defined here."
+msgstr ""
+"Gali būti naudojama i.SAF ataskaitoms. Tarifas paimamas iš <strong>PVM "
+"klasifikatoriaus</strong>, ignoruojant čia apibrėžtą „Mokesčių tarifas“."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:556
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:592
 msgid "Missing account for internal transfer"
 msgstr "Trūksta sąskaitos vidiniam pervedimui"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:554
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:590
 msgid "Missing paying account"
 msgstr "Trūksta mokėjimo sąskaitos"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:552
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:588
 msgid "Missing receiving account"
 msgstr "Trūksta gavimo sąskaitos"
 
@@ -722,7 +803,7 @@ msgstr "Turi būti CAMT.053 formate (ISO 20022 XML)."
 msgid "No applicable price found"
 msgstr "Nerasta taikoma kaina"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:551
+#: lithuania_compliance/public/js/ItemPricesModal.vue:526
 msgid "No applicable price to edit."
 msgstr "Nėra taikomos kainos redaguoti."
 
@@ -730,7 +811,7 @@ msgstr "Nėra taikomos kainos redaguoti."
 msgid "No data to display."
 msgstr "Nėra duomenų rodyti."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:187
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:221
 msgid "No import file selected."
 msgstr "Nepasirinktas importo failas."
 
@@ -738,11 +819,11 @@ msgstr "Nepasirinktas importo failas."
 msgid "No response from server."
 msgstr "Nėra atsakymo iš serverio."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:232
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:266
 msgid "No transactions to display."
 msgstr "Nėra transakcijų rodyti."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:146
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:180
 msgid "Nothing was imported."
 msgstr "Nieko nebuvo importuota."
 
@@ -756,11 +837,11 @@ msgstr "Lapkritis"
 msgid "October"
 msgstr "Spalis"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:589
+#: lithuania_compliance/public/js/ItemPricesModal.vue:564
 msgid "Open Item Price"
 msgstr "Atidaryti prekės kainą"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:136
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:153
 msgid "Outgoing"
 msgstr "Išeinantis"
 
@@ -768,7 +849,7 @@ msgstr "Išeinantis"
 msgid "Parsing transactions..."
 msgstr "Skaitomos operacijos..."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:241
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:275
 msgid "Party"
 msgstr "Šalis"
 
@@ -778,19 +859,22 @@ msgstr "Šalis"
 msgid "Payable Account"
 msgstr "Mokėtina sąskaita"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1003
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1073
 msgid "Payment to employee {0}"
 msgstr "Mokėjimas darbuotojui {0}"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1001
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1071
 msgid "Payment to supplier {0}"
 msgstr "Mokėjimas tiekėjui {0}"
 
 #. Description of the 'Employee Payable Account Mapping' (Table) field in
 #. DocType 'Lithuania Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:148
-msgid "Per-employee override of the payable account used in bank import payments."
-msgstr "Darbuotojo mokėtinos sąskaitos perrašymas, naudojamas banko importo mokėjimuose."
+msgid ""
+"Per-employee override of the payable account used in bank import payments."
+msgstr ""
+"Darbuotojo mokėtinos sąskaitos perrašymas, naudojamas banko importo "
+"mokėjimuose."
 
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:47
 msgid "Period"
@@ -807,26 +891,26 @@ msgstr "Prašome užpildyti visus privalomus laukus"
 msgid "Preview"
 msgstr "Peržiūra"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:477
-#: lithuania_compliance/public/js/ItemPricesModal.vue:576
+#: lithuania_compliance/public/js/ItemPricesModal.vue:452
+#: lithuania_compliance/public/js/ItemPricesModal.vue:551
 msgid "Price"
 msgstr "Kaina"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:469
-#: lithuania_compliance/public/js/ItemPricesModal.vue:567
+#: lithuania_compliance/public/js/ItemPricesModal.vue:444
+#: lithuania_compliance/public/js/ItemPricesModal.vue:542
 msgid "Price List"
 msgstr "Kainoraštis"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:511
+#: lithuania_compliance/public/js/ItemPricesModal.vue:486
 msgid "Price created successfully"
 msgstr "Kaina sėkmingai sukurta"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:395
+#: lithuania_compliance/public/js/ItemPricesModal.vue:370
 msgid "Price deleted successfully"
 msgstr "Kaina sėkmingai ištrinta"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:439
-#: lithuania_compliance/public/js/ItemPricesModal.vue:601
+#: lithuania_compliance/public/js/ItemPricesModal.vue:414
+#: lithuania_compliance/public/js/ItemPricesModal.vue:577
 msgid "Price updated successfully"
 msgstr "Kaina sėkmingai atnaujinta"
 
@@ -849,16 +933,16 @@ msgid "Purchase VAT Account"
 msgstr "Pirkimo PVM kor. sąskaita"
 
 #. Label of the rate (Float) field in DocType 'VAT Classificator'
-#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:41
+#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:42
 #: lithuania_compliance/public/js/isaf_utils.js:39
 msgid "Rate (%)"
 msgstr "Norma (%)"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:997
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:1067
 msgid "Receipt from {0}"
 msgstr "Gavimas iš {0}"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:138
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:155
 msgid "Receive payment"
 msgstr "Gauti mokėjimą"
 
@@ -899,7 +983,7 @@ msgstr "Gauta VS: Santraukos PVM sąskaita"
 
 #. Label of the reference (Data) field in DocType 'Structured Reference Account
 #. Mapping'
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:242
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:276
 #: lithuania_compliance/lithuania_compliance/doctype/structured_reference_account_mapping/structured_reference_account_mapping.json:21
 msgid "Reference"
 msgstr "Nuoroda"
@@ -926,6 +1010,7 @@ msgstr "Registro tipas"
 msgid "Reporting Period"
 msgstr "Ataskaitinis laikotarpis"
 
+
 #. Label of the section_rounding (Section Break) field in DocType 'Lithuania
 #. Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:40
@@ -944,12 +1029,12 @@ msgstr "Pardavimo suapvalinimo sąskaita"
 msgid "Sales VAT Account"
 msgstr "Pardavimo PVM kor. sąskaita"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:490
-#: lithuania_compliance/public/js/ItemPricesModal.vue:594
+#: lithuania_compliance/public/js/ItemPricesModal.vue:465
+#: lithuania_compliance/public/js/ItemPricesModal.vue:570
 msgid "Save"
 msgstr "Išsaugoti"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:494
+#: lithuania_compliance/public/js/ItemPricesModal.vue:469
 msgid "Saving..."
 msgstr "Saugoma..."
 
@@ -971,26 +1056,40 @@ msgstr "Nustatyti"
 msgid "Settings"
 msgstr "Nustatymai"
 
+#. Label of the skip_discrepancy_check (Check) field in DocType 'VAT
+#. Classificator'
+#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:49
+msgid "Skip VAT Sum Discrepancy Check"
+msgstr "Praleisti PVM sumos neatitikimų patikrinimą"
+
 #. Description of the 'EMV Account' (Link) field in DocType 'Lithuania
 #. Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:127
-msgid "Source account for EMV transactions that are transferred into the bank account."
+msgid ""
+"Source account for EMV transactions that are transferred into the bank "
+"account."
 msgstr "Šaltinio sąskaita EMV operacijoms, kurios pervedamos į banko sąskaitą."
 
 #. Description of the 'Cash Deposit Account' (Link) field in DocType 'Lithuania
 #. Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:113
-msgid "Source account for cash deposits (CAMT SubFmlyCd CDPT) that are transferred into the bank account."
-msgstr "Sąskaita grynųjų pinigų įnašams (CAMT SubFmlyCd CDPT), kurie pervedami į banko sąskaitą."
+msgid ""
+"Source account for cash deposits (CAMT SubFmlyCd CDPT) that are transferred "
+"into the bank account."
+msgstr ""
+"Sąskaita grynųjų pinigų įnašams (CAMT SubFmlyCd CDPT), kurie pervedami į "
+"banko sąskaitą."
 
 #. Name of a report
-#: lithuania_compliance/lithuania_compliance/report/stock_balance_with_barcode/stock_balance_with_barcode.json:18
-msgid "Stock Balance with Barcode"
-msgstr "Atsargų likutis su brūkšniniu kodu"
+
 
 #: lithuania_compliance/api/isaf.py:228
-msgid "Strange! No VAT Classificator found with code {0}. It should exist as it is assigned to an item {1}."
-msgstr "Keista. Nerasta PVM klasifikatoriaus su kodu {0}. Jis turėtų egzistuoti nes priskirtas elementui {1}."
+msgid ""
+"Strange! No VAT Classificator found with code {0}. It should exist as it is "
+"assigned to an item {1}."
+msgstr ""
+"Keista. Nerasta PVM klasifikatoriaus su kodu {0}. Jis turėtų egzistuoti nes "
+"priskirtas elementui {1}."
 
 #. Label of the structured_reference_account_mapping (Table) field in DocType
 #. 'Lithuania Compliance Settings'
@@ -1010,49 +1109,77 @@ msgstr "Siūlomos kainos"
 #: lithuania_compliance/lithuania_compliance/doctype/item_price_ignore_list/item_price_ignore_list.json:39
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:221
 #: lithuania_compliance/lithuania_compliance/doctype/structured_reference_account_mapping/structured_reference_account_mapping.json:36
-#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:54
+#: lithuania_compliance/lithuania_compliance/doctype/vat_classificator/vat_classificator.json:63
 msgid "System Manager"
 msgstr "Sistemos valdytojas"
 
-#: lithuania_compliance/api/isaf.py:323
-msgid "Tax entry found for tax code {0} but no items assigned to it. Please check your invoice items and taxes."
-msgstr "Mokesčio kodo {0} mokesčių įrašas rastas, bet jam nepriskirta jokių elementų. Patikrinkite savo sąskaitos faktūros elementus ir mokesčius."
+#: lithuania_compliance/api/isaf.py:324
+msgid ""
+"Tax entry found for tax code {0} but no items assigned to it. Please check "
+"your invoice items and taxes."
+msgstr ""
+"Mokesčio kodo {0} mokesčių įrašas rastas, bet jam nepriskirta jokių "
+"elementų. Patikrinkite savo sąskaitos faktūros elementus ir mokesčius."
 
 #: lithuania_compliance/public/js/isaf_utils.js:37
 msgid "Taxable Value"
 msgstr "Apmokestinamoji vertė"
 
 #: lithuania_compliance/public/js/isaf_utils.js:25
-msgid "Taxable Value: comes from fees table rows with Classificator set; if not set, uses the company's default from Settings."
-msgstr "Apmokestinamoji vertė: gaunama iš mokesčių lentelės eilučių su nustatytu klasifikatoriumi; jei nėra nustatyta, naudojama įmonės numatytoji iš Nustatymų."
+msgid ""
+"Taxable Value: comes from fees table rows with Classificator set; if not "
+"set, uses the company's default from Settings."
+msgstr ""
+"Apmokestinamoji vertė: gaunama iš mokesčių lentelės eilučių su nustatytu "
+"klasifikatoriumi; jei nėra nustatyta, naudojama įmonės numatytoji iš "
+"Nustatymų."
 
 #: lithuania_compliance/public/js/purchase_invoice.js:108
-msgid "The buying price for these items is lower than the invoice rate. Select the items to record a new buying price from today; existing prices are preserved as history."
-msgstr "Šių prekių pirkimo kaina yra mažesnė nei sąskaitos faktūros norma. Pasirinkite prekes, kad nuo šiandien įrašytumėte naują pirkimo kainą; pirkimo kainų istorija paliekama."
+msgid ""
+"The buying price for these items is lower than the invoice rate. Select the "
+"items to record a new buying price from today; existing prices are preserved "
+"as history."
+msgstr ""
+"Šių prekių pirkimo kaina yra mažesnė nei sąskaitos faktūros norma. "
+"Pasirinkite prekes, kad nuo šiandien įrašytumėte naują pirkimo kainą; "
+"pirkimo kainų istorija paliekama."
 
 #: lithuania_compliance/overrides.py:31 lithuania_compliance/overrides.py:99
-msgid "This invoice type does not allow 'Is Returned' to be checked. It has been automatically unmarked."
-msgstr "Šiam sąskaitos tipui negalima pažymėti „Grąžinimas“. Tai buvo automatiškai pataisyta."
+msgid ""
+"This invoice type does not allow 'Is Returned' to be checked. It has been "
+"automatically unmarked."
+msgstr ""
+"Šiam sąskaitos tipui negalima pažymėti „Grąžinimas“. Tai buvo automatiškai "
+"pataisyta."
 
 #: lithuania_compliance/overrides.py:23 lithuania_compliance/overrides.py:91
-msgid "This invoice type requires 'Is Returned' to be checked. It has been automatically marked."
-msgstr "Šiam sąskaitos tipui reikia pažymėti „Grąžinimas“. Tai buvo automatiškai pataisyta."
+msgid ""
+"This invoice type requires 'Is Returned' to be checked. It has been "
+"automatically marked."
+msgstr ""
+"Šiam sąskaitos tipui reikia pažymėti „Grąžinimas“. Tai buvo automatiškai "
+"pataisyta."
+
 
 #: lithuania_compliance/lithuania_compliance/doctype/i_saf_generation/i_saf_generation.js:51
 msgid "Total Invoices"
 msgstr "Iš viso sąskaitų"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:223
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:257
 msgid "Total incoming: {0}"
 msgstr "Viso įeinančių: {0}"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:227
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:261
 msgid "Total outgoing: {0}"
 msgstr "Viso išeinančių: {0}"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:239
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:273
 msgid "Type"
 msgstr "Tipas"
+
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:407
+msgid "Unexpected error while booking transaction {0}: {1}"
+msgstr "Įvyko netikėta klaida atliekant operaciją {0}: {1}"
 
 #. Description of the 'Business Code' (Data) field in DocType 'Supplier'
 #. Description of the 'Business Code' (Data) field in DocType 'Customer'
@@ -1061,7 +1188,7 @@ msgstr "Tipas"
 msgid "Unique number assigned to a company by the Lithuanian State"
 msgstr "Lietuvoje registruotai įmonei suteiktas unikalus numeris"
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:142
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:159
 msgid "Unknown"
 msgstr "Nežinomas"
 
@@ -1095,8 +1222,12 @@ msgstr "Naudojama i.SAF ataskaitose, jei iš kliento gauta debetinė sąskaita"
 #. Description of the 'Bank Fee Expense Account' (Link) field in DocType
 #. 'Lithuania Compliance Settings'
 #: lithuania_compliance/lithuania_compliance/doctype/lithuania_compliance_settings/lithuania_compliance_settings.json:162
-msgid "Used for small bank fees (e.g. < 1 EUR) detected in CAMT bank statement imports."
-msgstr "Naudojama mažoms banko mokesčiams (pvz., < 1 EUR), aptiktoms CAMT banko išrašų importuose."
+msgid ""
+"Used for small bank fees (e.g. < 1 EUR) detected in CAMT bank statement "
+"imports."
+msgstr ""
+"Naudojama mažoms banko mokesčiams (pvz., < 1 EUR), aptiktoms CAMT banko "
+"išrašų importuose."
 
 #. Label of the section_vat_accounts (Section Break) field in DocType
 #. 'Lithuania Compliance Settings'
@@ -1108,6 +1239,7 @@ msgstr "PVM kor. sąskaitos"
 #. Label of the vat_classificator (Link) field in DocType 'Purchase Taxes and
 #. Charges'
 #. Label of the vat_classificator (Link) field in DocType 'Sales Taxes and
+#. Charges'
 #. Label of the vat_classificator (Link) field in DocType 'Purchase Invoice
 #. Item'
 #. Label of the vat_classificator (Link) field in DocType 'Sales Invoice Item'
@@ -1124,14 +1256,14 @@ msgstr "PVM klasifikatorius"
 msgid "Valid"
 msgstr "Galioja"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:483
-#: lithuania_compliance/public/js/ItemPricesModal.vue:582
+#: lithuania_compliance/public/js/ItemPricesModal.vue:458
+#: lithuania_compliance/public/js/ItemPricesModal.vue:557
 #: lithuania_compliance/public/js/purchase_invoice.js:120
 msgid "Valid From"
 msgstr "Galioja nuo"
 
-#: lithuania_compliance/public/js/ItemPricesModal.vue:488
-#: lithuania_compliance/public/js/ItemPricesModal.vue:587
+#: lithuania_compliance/public/js/ItemPricesModal.vue:463
+#: lithuania_compliance/public/js/ItemPricesModal.vue:562
 #: lithuania_compliance/public/js/purchase_invoice.js:121
 msgid "Valid Until"
 msgstr "Galioja iki"
@@ -1145,6 +1277,7 @@ msgstr "Peržiūrėti"
 #. Description of the 'VAT Classificator' (Link) field in DocType 'Purchase
 #. Invoice Item'
 #. Description of the 'VAT Classificator' (Link) field in DocType 'Sales
+#. Invoice Item'
 #: lithuania_compliance/fixtures/custom_field.json:524
 msgid "Will override the VAT Classificator defined in the Item Doctype."
 msgstr "Pakeis PVM klasifikatorių, apibrėžtą prekės kortelėje."
@@ -1170,19 +1303,50 @@ msgstr "i.SAF įrašas"
 msgid "i.SAF XML file has been generated successfully."
 msgstr "i.SAF XML failas sėkmingai sugeneruotas."
 
-#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:277
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.py:574
+msgid "the counterparty"
+msgstr "sandorio šalis"
+
+#: lithuania_compliance/lithuania_compliance/doctype/bank_importer/bank_importer.js:311
 msgid "{0} invoice(s)"
 msgstr "{0} sąskaita(s)"
 
-#: lithuania_compliance/api/isaf.py:503
-msgid "{0} {1} does not have a valid bill number. Please set the bill number before exporting to i.SAF."
-msgstr "{0} {1} neturi galiojančio sąskaitos numerio. Prieš eksportuodami į i.SAF nustatykite sąskaitos numerį."
+#: lithuania_compliance/api/isaf.py:506
+msgid ""
+"{0} {1} does not have a valid bill number. Please set the bill number before "
+"exporting to i.SAF."
+msgstr ""
+"{0} {1} neturi galiojančio sąskaitos numerio. Prieš eksportuodami į i.SAF "
+"nustatykite sąskaitos numerį."
 
-#: lithuania_compliance/api/isaf.py:466
-msgid "{0} {1} is a draft, however, it is set to be exported per invoice_type_lt selection {2}. Please submit the document or change the invoice_type_lt to exclude from the i.SAF report."
-msgstr "{0} {1} yra juodraštis, tačiau jis nustatytas eksportuoti pagal sąskaitos tipą  {2}. Pateikite dokumentą arba pakeiskite tipą, kad neįtrauktumėte į i.SAF ataskaitą."
+#: lithuania_compliance/api/isaf.py:469
+msgid ""
+"{0} {1} is a draft, however, it is set to be exported per invoice_type_lt "
+"selection {2}. Please submit the document or change the invoice_type_lt to "
+"exclude from the i.SAF report."
+msgstr ""
+"{0} {1} yra juodraštis, tačiau jis nustatytas eksportuoti pagal sąskaitos "
+"tipą  {2}. Pateikite dokumentą arba pakeiskite tipą, kad neįtrauktumėte į "
+"i.SAF ataskaitą."
 
-#: lithuania_compliance/api/isaf.py:495
+#: lithuania_compliance/api/isaf.py:498
 msgid "{} {} does not have a bill date set. Using posting date instead."
-msgstr "{} {} neturi nustatytos sąskaitos datos. Vietoj to naudojama įrašymo data."
+msgstr ""
+"{} {} neturi nustatytos sąskaitos datos. Vietoj to naudojama įrašymo data."
 
+#~ msgid ""
+#~ "Checked {0} bank transactions. Created {1} payment entries ({2} "
+#~ "submitted, {3} draft)"
+#~ msgstr ""
+#~ "Patikrinta {0} banko operacijų. Sukurta {1} mokėjimo įrašų ({2} pateikta, "
+#~ "{3} juodraštis)"
+
+#~ msgid ""
+#~ "Could not determine a party or destination account for outgoing "
+#~ "transaction {0}"
+#~ msgstr ""
+#~ "Nepavyko nustatyti partnerio ar paskirties sąskaitos išeinančiai "
+#~ "operacijai {0}"
+
+#~ msgid "Created Payment Entries"
+#~ msgstr "Sukurti mokėjimo įrašai"
