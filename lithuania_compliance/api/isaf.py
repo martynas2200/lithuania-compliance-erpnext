@@ -175,10 +175,10 @@ def add_invoice_info(parent_element, invoice, purchase_invoice=False):
 			# The VAT rate expressed in per cent. This element may be not filled in (empty element) if no VAT rate is applicable according to the VAT classification (e.g. the supplies shall be exempt from VAT). If the VAT rate is equal to 0%, the value 0 shall be indicated.
 			ET.SubElement(document_total, "TaxPercentage").set("xsi:nil", "true")
 
-		if line["amount"] is not None and line["amount"] != 0.0:
-			ET.SubElement(document_total, "Amount").text = str(round(line["amount"], 2))
-		else:
+		if line["tax_percentage"] is None or line["amount"] is None:
 			ET.SubElement(document_total, "Amount").set("xsi:nil", "true")
+		else:
+			ET.SubElement(document_total, "Amount").text = str(round(line["amount"], 2))
 
 		if not purchase_invoice:
 			ET.SubElement(document_total, "VATPointDate2").set("xsi:nil", "true")
